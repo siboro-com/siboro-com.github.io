@@ -1,0 +1,23 @@
+{
+  "name": "siboro-com.github.io",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/siboro-com/siboro-com.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/siboro-com/siboro-com.github.io/issues"
+  },
+  "homepage": "https://github.com/siboro-com/siboro-com.github.io#readme",
+  "description": "",
+  "dependencies": {
+    "openspec": "^0.0.0"
+  }
+}
