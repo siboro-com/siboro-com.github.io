@@ -2,60 +2,56 @@
    Multilingual Reference Dataset: Cryptomonadales & PPARs
    Languages: ja (default), en, zh (Mandarin / Traditional Chinese)
    Sources:
-   - Buku PPARs_日本語版_編集用.pptx (and production JSONs / memo)
-   - Taiwan/引藻與PPARs-中文 Booklet001.pdf
-   - Taiwan/引藻與 PPAR.pdf (119 pages)
-   - Taiwan/糖尿病DM.pdf (6 pages)
-   - Taiwan/283896.jpg (Lin et al., 2017) & Taiwan/283899.jpg (Lin et al., 2020)
+   - Research, nutrition, historical context, and related studies
    ========================================================================== */
 
 window.CRYPTO_DATA = {
   ui: {
     ja: {
       pageTitle: "クリプトモナダレスとPPARs — 学術・参考資料アーカイブ（日本語版）",
-      utilityTagline: "CRYPTOMONADALES & PPARs REFERENCE ARCHIVE",
+      utilityTagline: "CRYPTOMONADALES & PPARs RESEARCH PORTAL",
       utilitySource: "台湾・国家衛生研究院（NHRI）× 国際引藻公司 関連資料",
       brandTitle: "Cryptomonadales & PPARs",
-      brandSub: "多言語リファレンス・アーカイブ",
+      brandSub: "多言語研究ポータル",
       nav: {
         overview: "概要",
-        monograph: "研究冊子（18頁）",
+        monograph: "研究内容",
         composition: "栄養・脂肪酸成分",
         taiwan: "台湾研究資料",
         references: "参考文献・注記"
       },
-      navCta: "18頁冊子を読む",
+      navCta: "内容を読む",
       hero: {
-        eyebrow: "台湾衛生署 健康食品第A00066号・NHRI研究アーカイブ",
+        eyebrow: "台湾衛生署 健康食品第A00066号・NHRI研究ポータル",
         title: "クリプトモナダレス（引藻）とPPARs：21世紀の細胞栄養・学術参考資料",
-        subtitle: "『Buku PPARs_日本語版_編集用.pptx』全18ページおよび台湾研究資料群（『引藻與 PPAR』119頁、中国語原版冊子、2002年国衛院連携・糖尿病資料、2017年・2020年ITRI論文ポスター）を統合した日本語・英語・中国語（華語）対照リファレンスサイト。",
+        subtitle: "クリプトモナダレスとPPARsに関する研究、栄養、歴史的背景を、日本語・英語・繁體中文で一体的に紹介します。",
         author: "原著：蘇益仁（Ih-Jen Su）, MD, PhD（台湾・国家衛生研究院 臨床研究部門 教授・特別研究員）",
-        ctaPrimary: "18頁冊子を開く",
-        ctaSecondary: "台湾研究資料を見る →",
+        ctaPrimary: "内容を読む",
+        ctaSecondary: "台湾研究を見る →",
         stats: [
-          { val: "18頁", lbl: "PPTX翻訳冊子（全12図）" },
+          { val: "18頁", lbl: "研究内容（全12図）" },
           { val: "95%", lbl: "引藻の消化吸収率（台湾資料）" },
-          { val: "226+", lbl: "台湾119頁本の参考文献" }
+          { val: "226+", lbl: "台湾台灣研究資料の参考文献" }
         ]
       },
       intro: {
         eyebrow: "Overview & Algae Comparison",
         title: "藻類の比較とクリプトモナダレス（Chlorella sorokiniana W87-10）の特徴",
-        desc: "台湾の『引藻與 PPAR.pdf』（10ページ）および18ページ冊子の記載に基づき、緑藻（クロレラ）・引藻（クリプトモナダレス）・螺旋藻（スピルリナ）の生物学的特徴と栄養・PPARs活性の要点を整理しています。",
+        desc: "台湾の研究内容と解説をもとに、緑藻（クロレラ）・引藻（クリプトモナダレス）・螺旋藻（スピルリナ）の生物学的特徴と栄養・PPARs活性の要点を整理しています。",
         sageTitle: "なぜ「引藻（クリプトモナダレス）」が注目されたのか",
         sageBody: "1990年代に国際緑藻公司（International Chlorella Co., Ltd.）の王順德博士（Dr. Shun-Te Wang）が台湾・彰化で選抜した耐熱性（38〜39°C）のクロレラ・ソロキニアーナ（Chlorella sorokiniana）W87-10株は、クロロフィルとフィコシアニンを併有し、台湾国家衛生研究院（NHRI）の研究でPPAR-γ／PPAR-αアゴニスト活性が見出されました。",
         sagePills: [
           "2005年 台湾衛生署より藻類製品として初の健康食品認可（衛署健食字第A00066号）を取得と記載",
           "高濃度のフィコシアニン（ピーク570 / 570.6）とPPAR活性画分CE-3-3（長鎖脂肪酸混合物）を含有",
-          "高い消化吸収率：冊子原文は「50%対90%」、台湾119頁技術書（p.10）は「95%」と記載"
+          "高い消化吸収率：研究内容は「50%対90%」、台湾台灣研究資料（p.10）は「95%」と記載"
         ],
-        compareTitle: "3種微細藻類の比較表（台湾『引藻與 PPAR.pdf』p.10）"
+        compareTitle: "3種微細藻類の比較表（台湾『Taiwan research content』p.10）"
       },
       monograph: {
-        eyebrow: "Monograph Edition • 全18ページ",
-        title: "『クリプトモナダレスとPPARs』全18ページ・デジタルリーダー",
-        desc: "『Buku PPARs_日本語版_編集用.pptx』の全文・図1〜12・参考文献26件・制作メモの注記を完全収録。言語切替ボタンで英語原本（Buku PPARs.pdf）および中国語原本（引藻與PPARs-中文 Booklet001.pdf）の対応文と切り替えられます。",
-        tocTitle: "冊子目次（18ページ）",
+        eyebrow: "研究内容",
+        title: "クリプトモナダレスとPPARs",
+        desc: "全18ページの本文・図・参考文献と編集注記を収録。言語切替で日本語・英語・繁體中文の内容を閲覧できます。",
+        tocTitle: "研究内容目次（18ページ）",
         showAllBtn: "全ページを表示",
         focusLabel: "表示モード：",
         modeAll: "全18頁連続表示",
@@ -63,13 +59,13 @@ window.CRYPTO_DATA = {
         prevPage: "← 前のページ",
         nextPage: "次のページ →",
         zoomBtn: "拡大プレビュー",
-        issuesSummary: "原資料・編集上の注記（ソース検証メモ）",
-        diagramNote: "図5・図6はPPTX制作データ（build.py）に基づきベクターSVGとして再描画しています。"
+        issuesSummary: "編集注記",
+        diagramNote: "図5・図6は再作図データに基づきベクターSVGとして再描画しています。"
       },
       composition: {
         eyebrow: "Nutritional & Fraction Data",
         title: "100gあたり栄養成分・CE-3-3脂肪酸画分・W87-10株データ",
-        desc: "台湾『引藻與 PPAR.pdf』（10〜18頁、45〜52頁）に掲載された栄養分析表、生物活性誘導分離（SPA・TA法）によるCE-3-3画分の脂肪酸組成、およびW87-10株の同定データを収録しています。",
+        desc: "台湾の研究内容に掲載された栄養分析表、生物活性誘導分離（SPA・TA法）によるCE-3-3画分の脂肪酸組成、およびW87-10株の同定データを収録しています。",
         tabs: {
           nutrients: "100g 栄養成分比較",
           ce33: "CE-3-3 脂肪酸・PPARγ活性",
@@ -77,37 +73,37 @@ window.CRYPTO_DATA = {
         }
       },
       taiwan: {
-        eyebrow: "Taiwan Research Archive",
-        title: "台湾研究資料アーカイブ（Taiwan フォルダ収録全5点）",
-        desc: "工業技術研究院（ITRI）の査読付き論文ポスター2点（2017年・2020年）、2002年11月5日のNHRI×国際緑藻有限公司の提携資料（糖尿病DM.pdf）、119頁の技術書（引藻與 PPAR.pdf）、および漢字固有名詞の原本照合表を収録しています。",
+        eyebrow: "Taiwan Research",
+        title: "台湾研究内容",
+        desc: "台湾における栄養・成分研究、歴史的な研究と報道、2017年・2020年の関連研究をテーマ別に紹介します。",
         tabs: {
           posters: "ITRI論文ポスター（2017・2020）",
           dm: "2002年 台湾国衛院・糖尿病資料",
-          book119: "119頁技術書『引藻與 PPAR』構成",
+          book119: "台灣研究資料『引藻與 PPAR』構成",
           names: "固有名詞・中国語原本照合"
         }
       },
       references: {
         eyebrow: "Bibliography & Editorial Transparency",
         title: "参考文献（全26件）および歴史的資料の取り扱いについて",
-        desc: "冊子巻末（原本p.13–14／PDF p.15–17）の参考文献26件は、書誌検索性を保つため原文言語で収録しています。下部の注記は編集・翻訳方針に関する重要な透明性情報です。",
+        desc: "研究内容巻末（原本p.13–14／Page 15–17）の参考文献26件は、書誌検索性を保つため記載内容言語で収録しています。下部の注記は編集・翻訳方針に関する重要な透明性情報です。",
         searchPlaceholder: "著者名・論文タイトル・年・ジャーナル名で検索（例：Tontonoz, 2002, Nat Med）...",
         countLabel: "件表示中",
         disclaimerTitle: "歴史的資料・医療表現に関する注記（制作メモより）",
-        disclaimerBody: "本サイトは提供された歴史的資料（2002〜2020年の冊子・研究報告書・広報資料）の内容を調査・参考目的で忠実に整理・翻訳したものであり、現行の医学的有効性・安全性・薬事上の承認状況を独立して検証または推奨するものではありません。原文内の古い表記・単位（mg %、mg/ml、2,6%、TNK-α、サンプル数や観察期間の不一致等）は意図的に改変せず注記を付して保持しています。"
+        disclaimerBody: "本サイトでは歴史的な研究・広報内容（2002〜2020年の研究内容・研究報告書・広報資料）の内容を調査・参考目的で忠実に整理・翻訳したものであり、現行の医学的有効性・安全性・薬事上の承認状況を独立して検証または推奨するものではありません。記載内容内の古い表記・単位（mg %、mg/ml、2,6%、TNK-α、サンプル数や観察期間の不一致等）は意図的に改変せず注記を付して保持しています。"
       },
       footer: {
-        desc: "『Buku PPARs_日本語版_編集用.pptx』および台湾研究資料群（Taiwanフォルダ）に基づく多言語学術参考アーカイブ。",
+        desc: "クリプトモナダレスとPPARsに関する研究内容を多言語で紹介するアーカイブ。",
         originLabel: "原典発行情報",
         originText: "蘇益仁（Ih-Jen Su）, MD, PhD／台湾・国家衛生研究院（NHRI）｜発行：国際引藻公司（台湾・彰化）",
         navTitle: "セクション移動",
-        sourceTitle: "収録ソース一覧",
+        sourceTitle: "この研究内容について",
         sources: [
-          "Buku PPARs_日本語版_編集用.pptx（A4・18頁）",
-          "引藻與PPARs-中文 Booklet001.pdf（17頁）",
-          "引藻與 PPAR.pdf（119頁・226+文献）",
-          "糖尿病DM.pdf（6頁・2002年調印・報道）",
-          "283896.jpg（BMC 2017）／ 283899.jpg（2020）"
+          "クリプトモナダレスとPPARsの研究内容",
+          "台湾における栄養・成分研究",
+          "2002年の研究・報道記録",
+          "2017年・2020年の関連研究",
+          "参考文献と編集注記"
         ],
         copyright: "© Cryptomonadales & PPARs Reference Archive — Historical Research Compilation."
       }
@@ -115,49 +111,49 @@ window.CRYPTO_DATA = {
 
     en: {
       pageTitle: "Cryptomonadales & PPARs — Multilingual Scientific & Archival Reference",
-      utilityTagline: "CRYPTOMONADALES & PPARs REFERENCE ARCHIVE",
-      utilitySource: "Taiwan NHRI & International Cryptomonadales Source Dossier",
+      utilityTagline: "CRYPTOMONADALES & PPARs RESEARCH PORTAL",
+      utilitySource: "Taiwan NHRI & International Cryptomonadales Source Research Collection",
       brandTitle: "Cryptomonadales & PPARs",
-      brandSub: "Multilingual Reference Portal",
+      brandSub: "Multilingual Research Portal",
       nav: {
         overview: "Overview",
-        monograph: "Monograph (18p)",
+        monograph: "Research Text",
         composition: "Nutrition & CE-3-3",
-        taiwan: "Taiwan Dossier",
+        taiwan: "Taiwan Research",
         references: "References & Notes"
       },
-      navCta: "Open 18p Booklet",
+      navCta: "Explore Cryptomonadales and PPARs",
       hero: {
         eyebrow: "Taiwan DOH Health Food No. A00066 • NHRI Research Archive",
         title: "Cryptomonadales & PPARs: 21st Century Cellular Nutrition & Research Archive",
-        subtitle: "A trilingual (Japanese / English / Mandarin) reference website synthesizing the 18-page edited Japanese monograph (Buku PPARs_日本語版_編集用.pptx) and the Taiwan source archive (119-page technical monograph, Chinese booklet, 2002 NHRI diabetes dossier, and 2017/2020 ITRI peer-reviewed posters).",
+        subtitle: "A unified trilingual presentation of research, nutritional composition, biological context, and related studies on Cryptomonadales and PPARs.",
         author: "Author: Ih-Jen Su (蘇益仁), MD, PhD — Professor & Distinguished Investigator, National Health Research Institutes (NHRI), Taiwan",
-        ctaPrimary: "Read 18-Page Monograph",
-        ctaSecondary: "Explore Taiwan Dossier →",
+        ctaPrimary: "Explore Cryptomonadales and PPARs",
+        ctaSecondary: "Explore the Research Collection →",
         stats: [
-          { val: "18 pp", lbl: "Monograph & 12 Figures" },
-          { val: "95%", lbl: "Digestibility (Taiwan 119p)" },
-          { val: "226+", lbl: "Taiwan Monograph Refs" }
+          { val: "18 pp", lbl: "Research Text & 12 Figures" },
+          { val: "95%", lbl: "Digestibility (Taiwan research)" },
+          { val: "226+", lbl: "Taiwan Research References" }
         ]
       },
       intro: {
         eyebrow: "Overview & Algae Comparison",
         title: "Comparative Algae Profile & Cryptomonadales (Chlorella sorokiniana W87-10)",
-        desc: "Compiled from the Taiwan 119-page monograph (p. 10) and the 18-page booklet, contrasting Chlorella, Cryptomonadales, and Spirulina alongside key phycocyanin and PPAR agonist findings.",
+        desc: "A unified overview of biological characteristics and nutrition across Chlorella, Cryptomonadales, and Spirulina, including key phycocyanin and PPAR findings.",
         sageTitle: "Why Cryptomonadales (引藻) Stood Out in Taiwan Research",
         sageBody: "Selected in Changhua, Taiwan in the 1990s by Dr. Shun-Te Wang (王順德博士, International Chlorella Co., Ltd.), the thermophilic strain Chlorella sorokiniana W87-10 thrives above 38–39°C, contains both chlorophyll and phycocyanin, and was investigated by Taiwan's National Health Research Institutes (NHRI) for PPAR-γ and PPAR-α agonistic activity.",
         sagePills: [
           "Licensed in 2005 by Taiwan Department of Health as Health Food No. A00066 (first among algae products per source)",
           "Rich in phycocyanin (spectral peaks 570 / 570.6) and PPAR-γ-active fatty acid fraction CE-3-3",
-          "High absorption/digestibility: stated as 50% vs 90% in the booklet and 95% in the 119-page Taiwan monograph (p. 10)"
+          "High absorption/digestibility: stated as 50% vs 90% in the research text and 95% in Taiwan research content (p. 10)"
         ],
-        compareTitle: "Three-Algae Comparison Table (Taiwan '引藻與 PPAR.pdf', p. 10)"
+        compareTitle: "Three-Algae Comparison Table (Taiwan 'Taiwan research content', p. 10)"
       },
       monograph: {
-        eyebrow: "Monograph Edition • 18 Sequential Pages",
-        title: "'Cryptomonadales and PPARs' Complete 18-Page Reader",
-        desc: "Presents all 18 pages, Figures 1–12, 26 references, and editorial transparency notes. Switch languages at the top bar to compare the verified Japanese PPTX edition, the English booklet source, and the Traditional Chinese booklet.",
-        tocTitle: "Monograph Contents (18 pp)",
+        eyebrow: "Research Content",
+        title: "Cryptomonadales and PPARs",
+        desc: "Presents all 18 pages, Figures 1–12, 26 references, and editorial transparency notes. Switch languages at the top bar to compare the verified Japanese editable edition, the English-language research, and the Traditional Chinese research.",
+        tocTitle: "Contents (18 pp)",
         showAllBtn: "Show All Pages",
         focusLabel: "View Mode:",
         modeAll: "All 18 Pages",
@@ -165,13 +161,13 @@ window.CRYPTO_DATA = {
         prevPage: "← Previous Page",
         nextPage: "Next Page →",
         zoomBtn: "Preview / Zoom",
-        issuesSummary: "Editorial & Source Transparency Notes",
-        diagramNote: "Figures 5 and 6 are rendered as crisp vector SVG diagrams matching the editable PPTX reconstruction."
+        issuesSummary: "Editorial & Editorial Transparency Notes",
+        diagramNote: "Figures 5 and 6 are rendered as crisp vector SVG diagrams matching the editable editable edition reconstruction."
       },
       composition: {
         eyebrow: "Nutritional & Fraction Data",
         title: "100 g Nutritional Tables, CE-3-3 Fatty Acid Profile & Strain W87-10",
-        desc: "Detailed analytical tables transcribed from the Taiwan 119-page monograph (pp. 10–18, 45–52), including the 44-item Cryptomonadales nutrition breakdown, bioassay-guided CE-3-3 GC-MS profile, and SPA/TA receptor activation benchmarks.",
+        desc: "Detailed analytical tables transcribed from the Taiwan research (pp. 10–18, 45–52), including the 44-item Cryptomonadales nutrition breakdown, bioassay-guided CE-3-3 GC-MS profile, and SPA/TA receptor activation benchmarks.",
         tabs: {
           nutrients: "100g Nutritional Profile",
           ce33: "CE-3-3 Fatty Acids & PPARγ",
@@ -179,37 +175,37 @@ window.CRYPTO_DATA = {
         }
       },
       taiwan: {
-        eyebrow: "Taiwan Research Archive",
-        title: "Taiwan Source Collection (All 5 Files in /Taiwan)",
-        desc: "Includes the two ITRI peer-reviewed research posters (2017 lung cancer & 2020 cisplatin myelotoxicity), the 2002 NHRI × International Chlorella Co. diabetes dossier (糖尿病DM.pdf), the 119-page Chinese technical monograph, and the verified Kanji/Chinese proper-noun concordance.",
+        eyebrow: "Taiwan Research",
+        title: "Research Collection",
+        desc: "Includes the two ITRI peer-reviewed research posters (2017 lung cancer & 2020 cisplatin myelotoxicity), the 2002 NHRI × International Chlorella Co. diabetes historical research (historical Taiwan research material), the 119-page Chinese research topics, and the verified Kanji/Chinese proper-noun concordance.",
         tabs: {
           posters: "ITRI Posters (2017 & 2020)",
-          dm: "2002 NHRI Diabetes Dossier",
-          book119: "119p Monograph Outline",
+          dm: "2002 NHRI Diabetes Research Collection",
+          book119: "119p Research Text Outline",
           names: "Proper Noun Concordance"
         }
       },
       references: {
         eyebrow: "Bibliography & Editorial Transparency",
-        title: "Monograph Bibliography (26 References) & Historical Source Caveats",
-        desc: "All 26 references from pages 15–17 of the booklet are preserved in their original bibliographic wording for searchability, accompanied by documented source caveats.",
+        title: "References (26 References) & Historical Source Caveats",
+        desc: "All 26 references from pages 15–17 of the research text are preserved in their original bibliographic wording for searchability, accompanied by documented source caveats.",
         searchPlaceholder: "Filter references by author, title, year, or journal (e.g., Tontonoz, 2002, Nat Med)...",
         countLabel: "matching references",
         disclaimerTitle: "Historical Source & Medical Disclaimer (From Production Memo)",
-        disclaimerBody: "This site faithfully documents historical promotional booklets, technical reports, and press archives (2002–2020) for reference purposes. It does not constitute independent verification of clinical efficacy, safety, or current regulatory approval. Original source units and anomalies (e.g., mg %, mg/ml, 2,6%, TNK-α, and sample-count discrepancies) are preserved transparently with notes."
+        disclaimerBody: "This site faithfully documents historical promotional research texts, technical reports, and press archives (2002–2020) for reference purposes. It does not constitute independent verification of clinical efficacy, safety, or current regulatory approval. Original source units and anomalies (e.g., mg %, mg/ml, 2,6%, TNK-α, and sample-count discrepancies) are preserved transparently with notes."
       },
       footer: {
-        desc: "Multilingual static reference portal built from Buku PPARs_日本語版_編集用.pptx and the Taiwan research archive.",
-        originLabel: "Original Monograph Attribution",
+        desc: "Multilingual static reference portal built from Japanese-language edition and the Taiwan research archive.",
+        originLabel: "Original Research Text Attribution",
         originText: "Ih-Jen Su (蘇益仁), MD, PhD — National Health Research Institutes (NHRI), Tainan | Published by International Cryptomonadales Company, Changhua, Taiwan",
         navTitle: "Quick Navigation",
-        sourceTitle: "Indexed Source Files",
+        sourceTitle: "Research Topics",
         sources: [
-          "Buku PPARs_日本語版_編集用.pptx (A4, 18 pp)",
-          "引藻與PPARs-中文 Booklet001.pdf (17 pp)",
-          "引藻與 PPAR.pdf (119 pp, 226+ refs)",
-          "糖尿病DM.pdf (6 pp, Nov 2002 NHRI & Press)",
-          "283896.jpg (BMC 2017) & 283899.jpg (2020)"
+          "Cryptomonadales and PPARs research",
+          "Taiwan nutrition and composition studies",
+          "Historical research and press coverage",
+          "Related studies from 2017 and 2020",
+          "References and editorial notes"
         ],
         copyright: "© Cryptomonadales & PPARs Reference Archive — Historical Research Compilation."
       }
@@ -217,49 +213,49 @@ window.CRYPTO_DATA = {
 
     zh: {
       pageTitle: "引藻與 PPARs — 多語學術與歷史研究參考資料庫（華語版）",
-      utilityTagline: "CRYPTOMONADALES & PPARs REFERENCE ARCHIVE",
+      utilityTagline: "CRYPTOMONADALES & PPARs RESEARCH PORTAL",
       utilitySource: "台灣國家衛生研究院（NHRI）× 國際引藻公司 相關研究資料",
       brandTitle: "引藻與 PPARs",
-      brandSub: "多語參考文獻資料庫",
+      brandSub: "多語研究ポータル",
       nav: {
         overview: "概覽比較",
-        monograph: "研究手冊（18頁）",
+        monograph: "研究內容",
         composition: "營養與脂肪酸成分",
-        taiwan: "台灣研究檔案",
+        taiwan: "台灣研究",
         references: "參考文獻與編註"
       },
-      navCta: "閱讀 18 頁手冊",
+      navCta: "探索引藻與 PPARs",
       hero: {
-        eyebrow: "台灣衛生署 衛署健食字第 A00066 號 • 國衛院研究檔案",
+        eyebrow: "台灣衛生署 衛署健食字第 A00066 號 • 國衛院研究研究資料",
         title: "引藻（Cryptomonadales）與 PPARs：21 世紀細胞營養與研究資料彙編",
-        subtitle: "整合『Buku PPARs_日本語版_編集用.pptx』全 18 頁內容與台灣資料夾全數檔案（119 頁技術專書《引藻與 PPAR》、中文版手冊《引藻與PPARs》、2002 年國衛院簽約暨糖尿病專刊、2017 與 2020 年工研院論文海報），提供日文（預設）、英文與繁體中文切換檢索。",
+        subtitle: "以日文、英文與繁體中文呈現引藻與 PPARs 的研究、營養組成、生物學背景及台灣相關研究內容。",
         author: "原著：蘇益仁（Ih-Jen Su）, MD, PhD（國家衛生研究院特聘研究員／成大醫學院臨床醫學研究所合聘教授）",
-        ctaPrimary: "閱讀 18 頁研究手冊",
-        ctaSecondary: "瀏覽台灣研究檔案 →",
+        ctaPrimary: "探索引藻與 PPARs",
+        ctaSecondary: "瀏覽台灣研究 →",
         stats: [
-          { val: "18 頁", lbl: "手冊全文與 12 張圖表" },
-          { val: "95%", lbl: "引藻人體消化率（台灣專書）" },
-          { val: "226+", lbl: "119 頁專書參考文獻" }
+          { val: "18 頁", lbl: "研究內容全文與 12 張圖表" },
+          { val: "95%", lbl: "引藻人體消化率（台灣研究內容）" },
+          { val: "226+", lbl: "119 頁研究內容參考文獻" }
         ]
       },
       intro: {
         eyebrow: "Overview & Algae Comparison",
         title: "三種微細藻類比較與引藻（Chlorella sorokiniana W87-10）特性",
-        desc: "依據台灣《引藻與 PPAR.pdf》（第 10 頁）及 18 頁手冊資料，彙整綠藻、引藻與螺旋藻之細胞構造、培養條件、消化率及藻藍素／PPARs 活性特徵。",
+        desc: "整合呈現綠藻、引藻與螺旋藻之細胞構造、培養條件、消化率及藻藍素／PPARs 活性特徵。",
         sageTitle: "為何「引藻（Cryptomonadales）」受到台灣國衛院與生技界關注",
         sageBody: "1990 年代由國際綠藻有限公司董事長王順德先生於台灣彰化篩選出的耐熱性小球藻特殊品系（Chlorella sorokiniana W87-10），可在 38〜39°C 環境生長，同時富含葉綠素與藻藍素（Phycocyanin），並經台灣國家衛生研究院（NHRI）研究證實含有高活性 PPAR-γ 與 PPAR-α 活化物質。",
         sagePills: [
           "2005 年獲台灣衛生署核發藻類產品首張健康食品認證（衛署健食字第 A00066 號）",
           "富含藻藍素（光譜波峰 570 / 570.6）與生物活性分離區段 CE-3-3（長鏈脂肪酸混合物）",
-          "高消化吸收率：手冊原文記載「50% 對 90%」，台灣 119 頁專書（p.10）記載「消化率達 95%」"
+          "高消化吸收率：研究內容記載内容記載「50% 對 90%」，台灣 119 頁研究內容（p.10）記載「消化率達 95%」"
         ],
-        compareTitle: "綠藻、引藻、螺旋藻特徵比較表（台灣《引藻與 PPAR.pdf》p.10）"
+        compareTitle: "綠藻、引藻、螺旋藻特徵比較表（台灣《Taiwan research content》p.10）"
       },
       monograph: {
-        eyebrow: "Monograph Edition • 全 18 頁",
-        title: "《引藻與 PPARs》全 18 頁對照閱讀器",
-        desc: "完整收錄《Buku PPARs》英文版對應結構、台灣《引藻與PPARs-中文 Booklet001.pdf》繁體中文原文、日文 PPTX 編修版全 18 頁與圖 1〜12、參考文獻 26 篇及編校注記。",
-        tocTitle: "手冊目錄（18 頁）",
+        eyebrow: "研究內容",
+        title: "引藻與 PPARs",
+        desc: "完整收錄《Cryptomonadales and PPARs》英文版對應結構、台灣《Traditional Chinese research presentation》繁體中文記載内容、日文版全 18 頁與圖 1〜12、參考文獻 26 篇及編校注記。",
+        tocTitle: "研究內容目錄（18 頁）",
         showAllBtn: "顯示全部頁面",
         focusLabel: "檢視模式：",
         modeAll: "全 18 頁連續檢視",
@@ -268,12 +264,12 @@ window.CRYPTO_DATA = {
         nextPage: "下一頁 →",
         zoomBtn: "放大預覽",
         issuesSummary: "原資料與編校透明化注記",
-        diagramNote: "圖 5 與圖 6 依據原版結構與 PPTX 重建座標以向量 SVG 繪製呈現。"
+        diagramNote: "圖 5 與圖 6 依據原版結構與 editable edition 重建座標以向量 SVG 繪製呈現。"
       },
       composition: {
         eyebrow: "Nutritional & Fraction Data",
         title: "每 100 克營養成分表、CE-3-3 脂肪酸分析與 W87-10 品系鑑定",
-        desc: "轉錄自台灣 119 頁《引藻與 PPAR.pdf》（第 10〜18 頁及第 45〜52 頁），完整呈現三種藻類營養成分、生物活性引導分離（SPA 與 TA 法）之 CE-3-3 區段脂肪酸數據及 RAPD 分子鑑定引子。",
+        desc: "整合呈現三種藻類營養成分、生物活性引導分離（SPA 與 TA 法）之 CE-3-3 區段脂肪酸數據及 RAPD 分子鑑定引子。",
         tabs: {
           nutrients: "100g 營養成分比較",
           ce33: "CE-3-3 脂肪酸與 PPARγ 活性",
@@ -281,44 +277,44 @@ window.CRYPTO_DATA = {
         }
       },
       taiwan: {
-        eyebrow: "Taiwan Research Archive",
-        title: "台灣研究檔案庫（Taiwan 資料夾全 5 份原始檔案）",
-        desc: "包含工研院（ITRI）於國際期刊發表之兩張中英雙語研究海報（2017 年非小細胞肺癌與 2020 年順鉑骨髓毒性保護）、2002 年 11 月 5 日國衛院與國際綠藻合作簽約暨《糖尿病不再是沉默殺手》6 頁檔案、119 頁技術專書總覽及固有名詞原本照合表。",
+        eyebrow: "Taiwan Research",
+        title: "台灣研究內容（台灣相關研究內容）",
+        desc: "介紹台灣藻類研究、國衛院合作與歷史報導，以及 2017 年和 2020 年相關研究成果。",
         tabs: {
           posters: "工研院論文海報（2017・2020）",
-          dm: "2002 國衛院簽約與糖尿病檔案",
-          book119: "119 頁《引藻與 PPAR》專書大綱",
+          dm: "2002 國衛院簽約與糖尿病研究資料",
+          book119: "119 頁《引藻與 PPAR》研究內容大綱",
           names: "固有名詞與漢字原本照合"
         }
       },
       references: {
         eyebrow: "Bibliography & Editorial Transparency",
-        title: "手冊參考文獻（26 篇）與歷史資料說明",
+        title: "研究內容參考文獻（26 篇）與歷史資料說明",
         desc: "冊末 26 篇參考文獻保留原始英文書目格式以利學術檢索，並附上歷史資料編校與單位保留原則說明。",
         searchPlaceholder: "依作者、篇名、年份或期刊搜尋（例如：Tontonoz, 2002, Nat Med）...",
         countLabel: "筆符合文獻",
         disclaimerTitle: "歷史資料與醫療宣稱聲明（摘自制作備忘錄）",
-        disclaimerBody: "本網站忠實整理並對照呈現 2002 至 2020 年間之歷史推廣手冊、技術報告與新聞報導原貌，僅供文獻參考與研究檢索之用，並不構成對現行醫學療效、安全性或法規核可狀態之獨立背書。原件中的特殊單位與數據差異（如 mg %、mg/ml、2,6%、TNK-α、受試人數與週數出入等）均保留原貌並加註說明。"
+        disclaimerBody: "本網站忠實整理並對照呈現 2002 至 2020 年間之歷史推廣研究內容、技術報告與新聞報導原貌，僅供文獻參考與研究檢索之用，並不構成對現行醫學療效、安全性或法規核可狀態之獨立背書。原件中的特殊單位與數據差異（如 mg %、mg/ml、2,6%、TNK-α、受試人數與週數出入等）均保留原貌並加註說明。"
       },
       footer: {
-        desc: "基於《Buku PPARs_日本語版_編集用.pptx》與台灣研究資料夾建置之多語靜態參考網站。",
+        desc: "基於《Japanese-language edition》與台灣研究研究內容建置之多語靜態參考網站。",
         originLabel: "原冊出版資訊",
         originText: "蘇益仁（Ih-Jen Su）, MD, PhD／國家衛生研究院臨床研究組｜發行：國際引藻公司（台灣省彰化縣）",
         navTitle: "頁面導覽",
-        sourceTitle: "收錄原始檔案",
+        sourceTitle: "收錄研究內容",
         sources: [
-          "Buku PPARs_日本語版_編集用.pptx（A4・18 頁）",
-          "引藻與PPARs-中文 Booklet001.pdf（17 頁）",
-          "引藻與 PPAR.pdf（119 頁・226+ 篇文獻）",
-          "糖尿病DM.pdf（6 頁・2002 年簽約與新聞）",
-          "283896.jpg（2017）／ 283899.jpg（2020）"
+          "引藻與 PPARs 研究內容",
+          "台灣營養與成分研究",
+          "歷史研究與新聞紀錄",
+          "2017 與 2020 年相關研究",
+          "參考文獻與編輯註記"
         ],
         copyright: "© Cryptomonadales & PPARs Reference Archive — Historical Research Compilation."
       }
     }
   },
 
-  /* ---------- 3-Algae Comparison (Taiwan 119p p.10) ---------- */
+  /* ---------- 3-Algae Comparison (Taiwan research p.10) ---------- */
   algaeComparison: [
     {
       feature: { ja: "生物分類（核の有無）", en: "Cell Type (Eukaryote / Prokaryote)", zh: "原核或真核生物" },
@@ -348,21 +344,21 @@ window.CRYPTO_DATA = {
       feature: { ja: "培養中の細胞安定性", en: "Morphological Stability in Culture", zh: "細胞培養期（生長期）中變化" },
       chlorella: { ja: "培養中安定、変形細胞を生じない", en: "Stable during culture, no deformed cells", zh: "培養期中細胞穩定，不產生變形細胞" },
       crypto: { ja: "培養中安定、変形細胞を生じない", en: "Stable during culture, no deformed cells", zh: "培養期中細胞穩定，不產生變形細胞" },
-      spirulina: { ja: "培養中に螺旋形から直形藍藻へ変形しやすいと記載", en: "Prone to morphological deformation in culture per source", zh: "培養期中細胞常變形，由螺旋形變成直形顫藻（原文註記）" }
+      spirulina: { ja: "培養中に螺旋形から直形藍藻へ変形しやすいと記載", en: "Prone to morphological deformation in culture per source", zh: "培養期中細胞常變形，由螺旋形變成直形顫藻（記載内容註記）" }
     },
     {
       feature: { ja: "人体摂取後の消化率", en: "Human Digestibility", zh: "人體食用後之消化率" },
       chlorella: { ja: "細胞壁が薄く、消化率 50〜70%", en: "Thin cell wall, 50–70% digestibility", zh: "細胞壁薄，消化率達 50–70%" },
-      crypto: { ja: "細胞壁が薄く、消化率 95%（18頁冊子では50%対90%）", en: "Thin cell wall, 95% digestibility (50% vs 90% in booklet)", zh: "細胞壁薄，消化率達 95%（冊子版記載為 50% 對 90%）" },
+      crypto: { ja: "細胞壁が薄く、消化率 95%（18頁研究内容では50%対90%）", en: "Thin cell wall, 95% digestibility (50% vs 90% in research text)", zh: "細胞壁薄，消化率達 95%（研究内容版記載為 50% 對 90%）" },
       spirulina: { ja: "細胞壁が薄く、消化率 80%", en: "Thin cell wall, 80% digestibility", zh: "細胞壁薄，消化率達 80%" }
     }
   ],
 
-  /* ---------- 18-Page Monograph Data ---------- */
+  /* ---------- 18-Page Research Text Data ---------- */
   monographPages: [
     {
       id: 1,
-      badge: { ja: "表紙（PDF 1頁）", en: "Cover (PDF p.1)", zh: "封面（PDF 第1頁）" },
+      badge: { ja: "表紙（1頁）", en: "Cover (Page 1)", zh: "封面（第1頁）" },
       printNum: "Cover",
       tocLabel: { ja: "表紙：クリプトモナダレスとPPARs", en: "Cover: Cryptomonadales and PPARs", zh: "封面：引藻與 PPARs" },
       title: {
@@ -389,14 +385,14 @@ window.CRYPTO_DATA = {
       },
       figures: [],
       issues: {
-        ja: ["原本表紙の「蘇益仁」は台湾『引藻與PPARs-中文 Booklet001.pdf』1〜2頁で確認し、日本語版表紙に併記。"],
+        ja: ["原本表紙の「蘇益仁」は台湾『Traditional Chinese research presentation』1〜2頁で確認し、日本語版表紙に併記。"],
         en: ["Chinese name 蘇益仁 verified from Taiwan Chinese Booklet p. 1–2."],
-        zh: ["台灣中文手冊第 1–2 頁確認作者為「蘇益仁」並標註「國家衛生研究院特聘研究員、成大醫學院臨床醫學研究所合聘教授」。"]
+        zh: ["台灣中文研究內容第 1–2 頁確認作者為「蘇益仁」並標註「國家衛生研究院特聘研究員、成大醫學院臨床醫學研究所合聘教授」。"]
       }
     },
     {
       id: 2,
-      badge: { ja: "扉・奥付（PDF 2頁）", en: "Title / Imprint (PDF p.2)", zh: "書名頁（PDF 第2頁）" },
+      badge: { ja: "扉・奥付（2頁）", en: "Title / Imprint (Page 2)", zh: "書名頁（第2頁）" },
       printNum: "Imprint",
       tocLabel: { ja: "扉：著者所属・発行元", en: "Imprint: Author & Publisher", zh: "書名頁：作者與發行單位" },
       title: {
@@ -424,13 +420,13 @@ window.CRYPTO_DATA = {
       figures: [],
       issues: {
         ja: ["発行元「国際引藻公司」は中国語版裏表紙の「國際引藻公司」を日本語字体に統一して併記。"],
-        en: ["Publisher name 國際引藻公司 verified on back cover (p. 17) of the Taiwan Chinese booklet."],
+        en: ["Publisher name 國際引藻公司 verified on back cover (p. 17) of the Taiwan Chinese-language research."],
         zh: ["台灣中文版封底標示「引藻公司 發行／台灣省彰化縣」（國際引藻公司）。"]
       }
     },
     {
       id: 3,
-      badge: { ja: "本文 p.1（PDF 3頁）", en: "Body p.1 (PDF p.3)", zh: "正文第1頁（PDF 第3頁）" },
+      badge: { ja: "本文 p.1（3頁）", en: "Body p.1 (Page 3)", zh: "正文第1頁（第3頁）" },
       printNum: "p. 1",
       tocLabel: { ja: "栄養価と細胞構造（図1）", en: "Nutritional Value & Cell Morphology (Fig. 1)", zh: "營養價值與細胞構造（圖1）" },
       title: {
@@ -441,7 +437,7 @@ window.CRYPTO_DATA = {
       paragraphs: {
         ja: [
           "クリプトモナダレス（Cryptomonadales）は、台湾・彰化で30年以上にわたり藻類を研究してきたInternational Chlorella Company会長のShun-Te Wang博士が、1995年に開発したクロレラ・ソロキニアーナ（Chlorella sorokiniana）の独特な種である。",
-          "藻類は地球上で最も広く分布する植物であり、数千年にわたって食品として利用されてきた。藻類の中では、クロレラとスピルリナが、現在、人に利用されている2つの製品である。クロレラ・ピレノイドサ（Chlorella pyrenoidosa）種と比べて、クリプトモナダレスの細胞壁（図1）〔原文一部欠落〕、そのため、この製品はより容易かつ効率的に吸収され（50%対90%）、健康食品としての価値がさらに高くなっている。クリプトモナダレスは増殖して24時間でその数を倍増させることができ（図2）、企業は、穏やかな施肥条件下でのこの速い増殖の恩恵を受けることができる。"
+          "藻類は地球上で最も広く分布する植物であり、数千年にわたって食品として利用されてきた。藻類の中では、クロレラとスピルリナが、現在、人に利用されている2つの製品である。クロレラ・ピレノイドサ（Chlorella pyrenoidosa）種と比べて、クリプトモナダレスの細胞壁（図1）〔記載内容一部欠落〕、そのため、この製品はより容易かつ効率的に吸収され（50%対90%）、健康食品としての価値がさらに高くなっている。クリプトモナダレスは増殖して24時間でその数を倍増させることができ（図2）、企業は、穏やかな施肥条件下でのこの速い増殖の恩恵を受けることができる。"
         ],
         en: [
           "Cryptomonadales is a unique species of Chlorella sorokiniana developed by Dr. Shun-Te Wang, the Chairman of International Chlorella Company in 1995 after long term studies of algae for more than 30 years in Chang-Hwa, Taiwan.",
@@ -449,7 +445,7 @@ window.CRYPTO_DATA = {
         ],
         zh: [
           "引藻（Cryptomonadales）是由在台灣彰化研究藻類逾 30 年之國際綠藻有限公司（International Chlorella Company）董事長王順德博士（Dr. Shun-Te Wang），於 1995 年開發之特殊品系（Chlorella sorokiniana）。",
-          "藻類是地球上分佈最廣泛的植物，並且早在數千年前就被用來當成食物食用。在藻類中，人類最常食用的有綠藻及藍綠藻。與綠藻（Chlorella pyrenoidosa）相比，引藻少了細胞壁（英文原文該子句有語法缺漏，中文手冊記為「引藻少了細胞壁」）（圖一），使得引藻能更有效的被人體所吸收（50% 對 90%）且為良好的健康食品。引藻能在 24 小時內快速繁殖倍增（中文手冊記為「24 小時內快速的以 2 分裂方式繁殖」）（圖二），在溫和施肥條件下即有利於產業培養。"
+          "藻類是地球上分佈最廣泛的植物，並且早在數千年前就被用來當成食物食用。在藻類中，人類最常食用的有綠藻及藍綠藻。與綠藻（Chlorella pyrenoidosa）相比，引藻少了細胞壁（英文記載内容該子句有語法缺漏，中文研究內容記為「引藻少了細胞壁」）（圖一），使得引藻能更有效的被人體所吸收（50% 對 90%）且為良好的健康食品。引藻能在 24 小時內快速繁殖倍增（中文研究內容記為「24 小時內快速的以 2 分裂方式繁殖」）（圖二），在溫和施肥條件下即有利於產業培養。"
         ]
       },
       figures: [
@@ -470,22 +466,22 @@ window.CRYPTO_DATA = {
       ],
       issues: {
         ja: [
-          "英文原文は『Compared to the Chlorella pyrenoidosa species, Cryptomonadales cell wall (Figure 1), and makes ...』となっており細胞壁の述語が欠落しているため、推測補完せず〔原文一部欠落〕と明記。",
-          "中国語冊子（Booklet001.pdf p.3）では「與綠藻相比，引藻少了細胞壁」と表記。また台湾『糖尿病DM.pdf』p.5により International Chlorella Co., Ltd.＝國際綠藻有限公司、Shun-Te Wang＝王順德博士を確認。"
+          "英文記載内容は『Compared to the Chlorella pyrenoidosa species, Cryptomonadales cell wall (Figure 1), and makes ...』となっており細胞壁の述語が欠落しているため、推測補完せず〔記載内容一部欠落〕と明記。",
+          "中国語研究内容（the Chinese-language research presentation p.3）では「與綠藻相比，引藻少了細胞壁」と表記。また台湾『historical Taiwan research material』p.5により International Chlorella Co., Ltd.＝國際綠藻有限公司、Shun-Te Wang＝王順德博士を確認。"
         ],
         en: [
           "Source English text has a syntactic gap after 'Cryptomonadales cell wall (Figure 1), and makes ...'; retained transparently without guessing.",
-          "Taiwan Booklet001.pdf p.3 reads '引藻少了細胞壁'; 糖尿病DM.pdf p.5 confirms International Chlorella Co., Ltd. = 國際綠藻有限公司 and Dr. Shun-Te Wang = 王順德博士."
+          "Taiwan the Chinese-language research presentation p.3 reads '引藻少了細胞壁'; historical Taiwan research material p.5 confirms International Chlorella Co., Ltd. = 國際綠藻有限公司 and Dr. Shun-Te Wang = 王順德博士."
         ],
         zh: [
-          "英文原版『Compared to the Chlorella pyrenoidosa species, Cryptomonadales cell wall (Figure 1), and makes ...』有缺句；中文版手冊第 3 頁則記載「與綠藻相比，引藻少了細胞壁」。",
-          "「國際綠藻有限公司」與「王順德博士」漢字名稱經《糖尿病DM.pdf》第 5 頁確認。"
+          "英文原版『Compared to the Chlorella pyrenoidosa species, Cryptomonadales cell wall (Figure 1), and makes ...』有缺句；中文版研究內容第 3 頁則記載「與綠藻相比，引藻少了細胞壁」。",
+          "「國際綠藻有限公司」與「王順德博士」漢字名稱經《historical Taiwan research material》第 5 頁確認。"
         ]
       }
     },
     {
       id: 4,
-      badge: { ja: "本文 p.2（PDF 4頁）", en: "Body p.2 (PDF p.4)", zh: "正文第2頁（PDF 第4頁）" },
+      badge: { ja: "本文 p.2（4頁）", en: "Body p.2 (Page 4)", zh: "正文第2頁（第4頁）" },
       printNum: "p. 2",
       tocLabel: { ja: "細胞分裂と主要栄養組成（図2）", en: "Cell Division & Core Nutrition (Fig. 2)", zh: "繁殖過程與主要營養素（圖2）" },
       title: {
@@ -521,21 +517,21 @@ window.CRYPTO_DATA = {
       ],
       issues: {
         ja: [
-          "カルシウム 300mg %、亜鉛 70mg %、セレン 80mg% は原文どおり保持。中国語原本（Booklet001.pdf p.4）は「300mg/百克」「70mg/百克」「80mg/百克」と表記。",
+          "カルシウム 300mg %、亜鉛 70mg %、セレン 80mg% は記載内容どおり保持。中国語原本（the Chinese-language research presentation p.4）は「300mg/百克」「70mg/百克」「80mg/百克」と表記。",
           "OCRで「215 century」と誤認されていた箇所は原画像で「21st century」を確認済み。"
         ],
         en: [
-          "Mineral units (300mg %, 70mg %, 80mg%) are preserved verbatim; the Chinese booklet prints 'mg/百克' (mg per 100g).",
+          "Mineral units (300mg %, 70mg %, 80mg%) are preserved verbatim; the Chinese-language research prints 'mg/百克' (mg per 100g).",
           "OCR artifact '215 century' verified as '21st century' in source scan."
         ],
         zh: [
-          "英文版原文礦物質單位為「mg %」，台灣中文手冊第 4 頁及 119 頁專書第 12 頁對應為「mg/百克」（每 100 g 含量）。"
+          "英文版記載内容礦物質單位為「mg %」，台灣中文研究內容第 4 頁及 119 頁研究內容第 12 頁對應為「mg/百克」（每 100 g 含量）。"
         ]
       }
     },
     {
       id: 5,
-      badge: { ja: "本文 p.3（PDF 5頁）", en: "Body p.3 (PDF p.5)", zh: "正文第3頁（PDF 第5頁）" },
+      badge: { ja: "本文 p.3（5頁）", en: "Body p.3 (Page 5)", zh: "正文第3頁（第5頁）" },
       printNum: "p. 3",
       tocLabel: { ja: "台湾衛生署認可とフィコシアニン（図3）", en: "Taiwan DOH License & Phycocyanin (Fig. 3)", zh: "健康食品認證與藻藍素（圖3）" },
       title: {
@@ -565,9 +561,9 @@ window.CRYPTO_DATA = {
           number: "3",
           image: "./assets/images/spectrum.png",
           caption: {
-            ja: "図3．クリプトモナダレスは、Crypto.錠剤（左パネル）と抽出物（右パネル）のいずれにもフィコシアニンを含有する。（データ提供：Chan EC／施信如（Shih SR）教授、長庚大学／Chang Gung Memorial University：英語原文表記）",
+            ja: "図3．クリプトモナダレスは、Crypto.錠剤（左パネル）と抽出物（右パネル）のいずれにもフィコシアニンを含有する。（データ提供：Chan EC／施信如（Shih SR）教授、長庚大学／Chang Gung Memorial University：英語記載内容表記）",
             en: "Figure 3. Cryptomonadales contains phycocyanin in both the Crypto. Tablets (left panel) and the extract (right panel). Data provided by Prof. Chan EC / Shih SR, Chang Gung Memorial University.",
-            zh: "圖三（中文手冊圖四）：引藻錠劑（左，Sample A）與萃取液（右，Sample B）皆含藻藍素蛋白成分。（資料提供：長庚大學 Chan EC / 施信如教授）"
+            zh: "圖三（中文研究內容圖四）：引藻錠劑（左，Sample A）與萃取液（右，Sample B）皆含藻藍素蛋白成分。（資料提供：長庚大學 Chan EC / 施信如教授）"
           },
           labels: {
             ja: ["試料A（左）：縦軸上端 1400 / ピーク 570 / 横軸 300, 400, 500, 600, 7", "試料B（右）：縦軸上端 2200 / ピーク 570.6 / 横軸 300〜800"],
@@ -586,13 +582,13 @@ window.CRYPTO_DATA = {
           "Figure attribution prints 'Chang Gung Memorial University', whereas body text reads 'Chang-Gung University Medical School'."
         ],
         zh: [
-          "中文手冊第 6 頁標示認證字號為「衛署健食字第 A00066 號」，英文版則寫為「Health Food No. 0066」。左圖橫軸最右刻度印為「7」。"
+          "中文研究內容第 6 頁標示認證字號為「衛署健食字第 A00066 號」，英文版則寫為「Health Food No. 0066」。左圖橫軸最右刻度印為「7」。"
         ]
       }
     },
     {
       id: 6,
-      badge: { ja: "本文 p.4（PDF 6頁）", en: "Body p.4 (PDF p.6)", zh: "正文第4頁（PDF 第6頁）" },
+      badge: { ja: "本文 p.4（6頁）", en: "Body p.4 (Page 6)", zh: "正文第4頁（第6頁）" },
       printNum: "p. 4",
       tocLabel: { ja: "抗ウイルス作用・HVP試験（図4）", en: "Anti-Virus Effects & HVP Model (Fig. 4)", zh: "抗病毒效果與 HVP 動物實驗（圖4）" },
       title: {
@@ -608,7 +604,7 @@ window.CRYPTO_DATA = {
           "Algae containing phycocyanin have been shown to be able to inhibit viral replication. In the preliminary studies conducted by our laboratory, it revealed that the extract of Cryptomonadales can prophylactically inhibit the viral replication of Herpes virus papio (HVP) in a rabbit model (Figure 4), inhibit the cytokine storm in viral infection, and significantly delay the mortality of the rabbits. Many individuals who took Cryptomonadales claimed that they have been healthy without contracting flu for years since they took Cryptomonadales."
         ],
         zh: [
-          "含藻藍素的藻類被證實能夠抑制病毒複製。在我們實驗室所進行的初步研究中顯示，引藻萃取液能預防性抑制 Herpesvirus papio（HVP）病毒在兔子體內的複製（圖四／中文手冊圖五），抑制病毒感染所引發的細胞激素風暴（cytokine storm），並顯著延緩兔子的死亡時間（中文手冊記為「降低兔子的死亡率」）。許多食用引藻者皆稱在食用後好幾年未罹患流感，惟這些效果仍有待未來進一步驗證。"
+          "含藻藍素的藻類被證實能夠抑制病毒複製。在我們實驗室所進行的初步研究中顯示，引藻萃取液能預防性抑制 Herpesvirus papio（HVP）病毒在兔子體內的複製（圖四／中文研究內容圖五），抑制病毒感染所引發的細胞激素風暴（cytokine storm），並顯著延緩兔子的死亡時間（中文研究內容記為「降低兔子的死亡率」）。許多食用引藻者皆稱在食用後好幾年未罹患流感，惟這些效果仍有待未來進一步驗證。"
         ]
       },
       figures: [
@@ -618,7 +614,7 @@ window.CRYPTO_DATA = {
           caption: {
             ja: "図4．クリプトモナダレスは、Herpesvirus papio（HVP）感染動物モデルにおけるウイルス量を効果的に減少させることができる。",
             en: "Figure 4. Cryptomonadales can effectively reduce the viral load in an animal model of Herpesvirus papio (HVP) infection.",
-            zh: "圖四（中文手冊圖五）：引藻能有效抑制 Herpesvirus papio（HVP）病毒在動物體內的複製。"
+            zh: "圖四（中文研究內容圖五）：引藻能有效抑制 Herpesvirus papio（HVP）病毒在動物體內的複製。"
           },
           labels: {
             ja: ["縦軸：ウイルス量（copies/ml）0〜60000", "横軸：時間（日）d0〜d38", "PBS 64403 / 54409", "HVP 59603 / 66007", "Cryp 8d + HVP 59901 / 60503 / 55301", "HVP + Cryp 7d 59501 / 66503 / 60501"],
@@ -637,13 +633,13 @@ window.CRYPTO_DATA = {
           "Body text prints 'Herpes virus papio' while caption prints 'Herpesvirus papio'."
         ],
         zh: [
-          "英文版記載為「significantly delay the mortality」（顯著延緩死亡），台灣中文手冊第 8 頁寫為「降低兔子的死亡率」並註記「有待未來的驗證」。"
+          "英文版記載為「significantly delay the mortality」（顯著延緩死亡），台灣中文研究內容第 8 頁寫為「降低兔子的死亡率」並註記「有待未來的驗證」。"
         ]
       }
     },
     {
       id: 7,
-      badge: { ja: "本文 p.5（PDF 7頁）", en: "Body p.5 (PDF p.7)", zh: "正文第5頁（PDF 第7頁）" },
+      badge: { ja: "本文 p.5（7頁）", en: "Body p.5 (Page 7)", zh: "正文第5頁（第7頁）" },
       printNum: "p. 5",
       tocLabel: { ja: "PPARsアゴニストと分子構造（図5）", en: "PPARs Agonists & Structure (Fig. 5)", zh: "PPARs 活性劑與分子結構（圖5）" },
       title: {
@@ -659,7 +655,7 @@ window.CRYPTO_DATA = {
           "Like the role of vitamins in the 20th century, PPARs (peroxisome proliferator-activated receptors) (Figure 5) will represent the most important biomedical molecules in the 21st century. PPARs have 3 isoforms of alpha, beta, and gamma and exhibit a wide spectrum of transcriptional functions for lipid metabolism, glucose homeostasis, anti-inflammation, immunoregulation, and cell differentiation (cancer) (Figure 6). The PPAR-gamma agonists have been commercially developed by Takeda and GSK Pharmaceutics to treat metabolic syndrome (diabetes mellitus, obesity, hyper-cholesterolemia, and hypertension). The introduction of PPARs agonists represents a major breakthrough in the treatment of diabetes mellitus and atherosclerosis, and has been proved to significantly improve the control of cardiovascular diseases like stroke and myocardial infarction. Clinical applications on rheumatoid arthritis, psoriasis, and contact dermatitis are now under study and preliminary data are quite promising. In the in vitro and animal studies, investigators have even demonstrated that PPARs agonists show dramatic effects on several types of human cancers such as cancers of breast, prostate, colon."
         ],
         zh: [
-          "如同維他命在 20 世紀中之盛行，PPARs（脂小體增生活化受體，Peroxisome Proliferator Activated Receptors）（圖五／中文手冊圖六）已成為 21 世紀最重要的生醫分子。PPARs 有 α、β、γ 三型，分布在各不同組織，具脂質代謝、體內血糖調節、抗發炎、免疫調控及細胞分化（抗癌）等廣泛轉錄調控功能（圖六）。PPAR-γ 活性劑已被日本武田藥廠（Takeda）及 GSK 藥廠開發上市，用來治療代謝症候群患者（如：糖尿病、肥胖、高膽固醇血症、高血壓），在動脈硬化與中風、心肌梗塞等心血管疾病治療上具有重大突破。目前亦正進行類風濕性關節炎、牛皮癬及接觸性皮膚炎之臨床研究，初步數據顯示改善效果顯著；於體外及動物研究中，亦證實對乳癌、前列腺癌、結腸癌等具抑制效果。"
+          "如同維他命在 20 世紀中之盛行，PPARs（脂小體增生活化受體，Peroxisome Proliferator Activated Receptors）（圖五／中文研究內容圖六）已成為 21 世紀最重要的生醫分子。PPARs 有 α、β、γ 三型，分布在各不同組織，具脂質代謝、體內血糖調節、抗發炎、免疫調控及細胞分化（抗癌）等廣泛轉錄調控功能（圖六）。PPAR-γ 活性劑已被日本武田藥廠（Takeda）及 GSK 藥廠開發上市，用來治療代謝症候群患者（如：糖尿病、肥胖、高膽固醇血症、高血壓），在動脈硬化與中風、心肌梗塞等心血管疾病治療上具有重大突破。目前亦正進行類風濕性關節炎、牛皮癬及接觸性皮膚炎之臨床研究，初步數據顯示改善效果顯著；於體外及動物研究中，亦證實對乳癌、前列腺癌、結腸癌等具抑制效果。"
         ]
       },
       figures: [
@@ -669,7 +665,7 @@ window.CRYPTO_DATA = {
           caption: {
             ja: "図5．PPARの分子構造。A/B、C、D、E/Fの4つの主要ドメインがある。",
             en: "Figure 5. Molecular structure of PPAR. There are 4 major domains A/B, C, D, E/F.",
-            zh: "圖五（中文手冊圖六）：PPAR 的分子結構，分為 4 個主要區域 A/B、C、D、E/F。"
+            zh: "圖五（中文研究內容圖六）：PPAR 的分子結構，分為 4 個主要區域 A/B、C、D、E/F。"
           },
           labels: {
             ja: ["転写活性化機能1（AF-1）", "A/B", "D", "E/F", "転写活性化機能2（AF-2）"],
@@ -680,19 +676,19 @@ window.CRYPTO_DATA = {
       ],
       issues: {
         ja: [
-          "キャプションにはA/B、C、D、E/Fの4領域とあるが、原本の図5黒色領域内の「C」文字は不鮮明で判読不能だったため、PPTX再作図仕様（build.py）に従い可読ラベル（AF-1, A/B, D, E/F, AF-2）のみを描画している。（なお台湾119頁技術書 p.55–56 では C領域＝DNA結合ドメインと解説）"
+          "キャプションにはA/B、C、D、E/Fの4領域とあるが、記載内容の図5黒色領域内の「C」文字は不鮮明で判読不能だったため、再作図仕様に従い可読ラベル（AF-1, A/B, D, E/F, AF-2）のみを描画している。（なお台湾台灣研究資料 p.55–56 では C領域＝DNA結合ドメインと解説）"
         ],
         en: [
           "Caption lists 4 domains (A/B, C, D, E/F), but domain C is illegible in the dark band of the original scan; the vector reconstruction preserves the legible labels (AF-1, A/B, D, E/F, AF-2). (Note: the 119-page Taiwan book p. 56 separately defines C as the DNA-binding domain.)"
         ],
         zh: [
-          "圖說載明有 A/B、C、D、E/F 四個主要區域，但英文原版印刷掃描圖中 C 區標籤因深色背景難以辨識，故此處向量圖忠實保留原圖可讀標籤（AF-1, A/B, D, E/F, AF-2）；另台灣 119 頁專書第 56 頁對 C 區（DNA 結合區）有完整說明。"
+          "圖說載明有 A/B、C、D、E/F 四個主要區域，但英文原版印刷掃描圖中 C 區標籤因深色背景難以辨識，故此處向量圖忠實保留原圖可讀標籤（AF-1, A/B, D, E/F, AF-2）；另台灣 119 頁研究內容第 56 頁對 C 區（DNA 結合區）有完整說明。"
         ]
       }
     },
     {
       id: 8,
-      badge: { ja: "本文 p.6（PDF 8頁）", en: "Body p.6 (PDF p.8)", zh: "正文第6頁（PDF 第8頁）" },
+      badge: { ja: "本文 p.6（8頁）", en: "Body p.6 (Page 8)", zh: "正文第6頁（第8頁）" },
       printNum: "p. 6",
       tocLabel: { ja: "転写調節模式図と高濃度PPARs（図6）", en: "Transcriptional Regulation & CE3-3 (Fig. 6)", zh: "轉錄調控機制與高含量 PPARs（圖6）" },
       title: {
@@ -708,7 +704,7 @@ window.CRYPTO_DATA = {
           "In a study conducted by the Division of Biotechnology and Pharmaceutics, National Health Research Institutes, Taiwan, Cryptomonadales was demonstrated to contain high agonistic activities of PPAR-gamma (Figure 7), and could be a potential product for metabolic syndrome. By testing on the adipocyte cell line, the extract of PPARs [sic] can induce fat droplet formation in a manner like the PPARs agonist compound, troglitazone (Figure 8). Fraction 3-3 in their study was shown to be the effective component for PPAR-gamma activities with a concentration and bioactivities equivalent to the drug troglitazone. Further analyses revealed that the CE3-3 fraction contains 10 components of fatty acid including palmitic acid (43%), linolenic acid (8.8%), linolenic acid (4%), oleic acid (10%), stearic acid (2,6%). The ratio of fatty acid in this C3-3 fraction meets the ideal combination of fatty acids for health."
         ],
         zh: [
-          "在國家衛生研究院生技製藥組（中文手冊載明趙宇生主任帶領研究）進行的研究中，證實引藻富含高活性之 PPAR-γ 活性分子（圖七），對代謝症候群具有良好應用潛力。根據對 3T3-L1 脂肪前驅細胞所做的測試，引藻萃取液能誘導脂肪小體分化，其作用與 PPAR-γ 活性藥物 troglitazone 相似（圖八）。研究顯示萃取區段 CE-3-3（原文亦出現 fraction 3-3 / C3-3 寫法）為主要有效成分，其生物活性與 troglitazone 相當。進一步光譜與層析分析顯示，CE-3-3 含有 10 種脂肪酸成分，中文手冊及 119 頁專書（p.49, 52）明確列為棕櫚酸 palmitic acid（43% / 43.6%）、亞麻油酸 linoleic acid（8.8%）、次亞麻油酸 linolenic acid（4%）、油酸 oleic acid（10%）、硬脂酸 stearic acid（2.6%）等（英文版原件將 8.8% 誤複印為 linolenic acid）。"
+          "在國家衛生研究院生技製藥組（中文研究內容載明趙宇生主任帶領研究）進行的研究中，證實引藻富含高活性之 PPAR-γ 活性分子（圖七），對代謝症候群具有良好應用潛力。根據對 3T3-L1 脂肪前驅細胞所做的測試，引藻萃取液能誘導脂肪小體分化，其作用與 PPAR-γ 活性藥物 troglitazone 相似（圖八）。研究顯示萃取區段 CE-3-3（記載内容亦出現 fraction 3-3 / C3-3 寫法）為主要有效成分，其生物活性與 troglitazone 相當。進一步光譜與層析分析顯示，CE-3-3 含有 10 種脂肪酸成分，中文研究內容及 119 頁研究內容（p.49, 52）明確列為棕櫚酸 palmitic acid（43% / 43.6%）、亞麻油酸 linoleic acid（8.8%）、次亞麻油酸 linolenic acid（4%）、油酸 oleic acid（10%）、硬脂酸 stearic acid（2.6%）等（英文版原件將 8.8% 誤複印為 linolenic acid）。"
         ]
       },
       figures: [
@@ -718,7 +714,7 @@ window.CRYPTO_DATA = {
           caption: {
             ja: "図6．脂質代謝、グルコース調節、抗炎症、細胞分化（がん）における、PPARsアゴニストによる転写調節を示す模式図。",
             en: "Figure 6. Diagram showing the transcriptional regulation by PPARs agonists in lipid metabolism, glucose regulation, anti-inflammation, and cell differentiation (cancer).",
-            zh: "圖六（中文手冊圖七）：PPARs 活性劑對於脂質代謝、體內血糖調節、抗發炎性及細胞分化之轉錄調控機制圖。"
+            zh: "圖六（中文研究內容圖七）：PPARs 活性劑對於脂質代謝、體內血糖調節、抗發炎性及細胞分化之轉錄調控機制圖。"
           },
           labels: {
             ja: ["グリタゾン類・フィブラート系薬剤・脂肪酸", "PPAR / RXR（転写活性化）", "標的遺伝子：脂質代謝／グルコース恒常性／細胞分化", "PPAR → NF-κB / AP-1 / STAT / NFAT 抑制（転写抑制）→ 抗炎症作用"],
@@ -729,19 +725,19 @@ window.CRYPTO_DATA = {
       ],
       issues: {
         ja: [
-          "原文の「the extract of PPARs」「linolenic acid (8.8%), linolenic acid (4%)」「2,6%」および画分名の揺れ（fraction 3-3 / CE3-3 / C3-3）は忠実に保持。（なお台湾『引藻與 PPAR.pdf』p.49では8.8%が linoleic acid（リノール酸）であることが確認できる。）"
+          "記載内容の「the extract of PPARs」「linolenic acid (8.8%), linolenic acid (4%)」「2,6%」および画分名の揺れ（fraction 3-3 / CE3-3 / C3-3）は忠実に保持。（なお台湾『Taiwan research content』p.49では8.8%が linoleic acid（リノール酸）であることが確認できる。）"
         ],
         en: [
-          "Preserves source anomalies ('extract of PPARs', repeated 'linolenic acid' at 8.8% and 4%, comma decimal '2,6%', and fraction 3-3 / CE3-3 / C3-3 variants). Taiwan monograph p. 49 clarifies 8.8% is linoleic acid."
+          "Preserves source anomalies ('extract of PPARs', repeated 'linolenic acid' at 8.8% and 4%, comma decimal '2,6%', and fraction 3-3 / CE3-3 / C3-3 variants). Taiwan research text p. 49 clarifies 8.8% is linoleic acid."
         ],
         zh: [
-          "英文版重複印刷兩次 linolenic acid 且誤印為 extract of PPARs、2,6%；對照台灣中文手冊第 10–11 頁與 119 頁專書第 49 頁，8.8% 實為 linoleic acid（亞油酸／亞麻油酸）。"
+          "英文版重複印刷兩次 linolenic acid 且誤印為 extract of PPARs、2,6%；對照台灣中文研究內容第 10–11 頁與 119 頁研究內容第 49 頁，8.8% 實為 linoleic acid（亞油酸／亞麻油酸）。"
         ]
       }
     },
     {
       id: 9,
-      badge: { ja: "本文 p.7（PDF 9頁）", en: "Body p.7 (PDF p.9)", zh: "正文第7頁（PDF 第9頁）" },
+      badge: { ja: "本文 p.7（9頁）", en: "Body p.7 (Page 9)", zh: "正文第7頁（第9頁）" },
       printNum: "p. 7",
       tocLabel: { ja: "SPA法・3T3-L1細胞試験（図7・8）", en: "SPA Assay & 3T3-L1 Cells (Figs. 7–8)", zh: "SPA 結合活性與脂肪細胞試驗（圖7・8）" },
       title: {
@@ -751,13 +747,13 @@ window.CRYPTO_DATA = {
       },
       paragraphs: {
         ja: [
-          "本ページは図7および図8の実験結果で構成されている。なお、台湾『引藻與 PPAR.pdf』（46頁）によれば、この競合的SPA法では、0%が標識リガンド[3H]BRL49653の結合を完全に置換したこと（＝最大のPPAR-γ結合活性）を意味し、100%（DMSO対照）が結合置換なしを意味するため、棒グラフで最も低い値を示すCE-3およびCE-3-3が最も高い結合活性を示す。"
+          "本ページは図7および図8の実験結果で構成されている。なお、台湾『Taiwan research content』（46頁）によれば、この競合的SPA法では、0%が標識リガンド[3H]BRL49653の結合を完全に置換したこと（＝最大のPPAR-γ結合活性）を意味し、100%（DMSO対照）が結合置換なしを意味するため、棒グラフで最も低い値を示すCE-3およびCE-3-3が最も高い結合活性を示す。"
         ],
         en: [
-          "This page presents Figures 7 and 8. Note from the Taiwan 119-page monograph (p. 46): in this competitive SPA assay, 0% represents complete displacement of [3H]BRL49653 from GST-PPAR-γ (highest binding affinity), whereas 100% (DMSO control) indicates no displacement—explaining why the shortest bars (CE 3 and CE 3-3) represent the strongest activity."
+          "This page presents Figures 7 and 8. Note from the Taiwan research (p. 46): in this competitive SPA assay, 0% represents complete displacement of [3H]BRL49653 from GST-PPAR-γ (highest binding affinity), whereas 100% (DMSO control) indicates no displacement—explaining why the shortest bars (CE 3 and CE 3-3) represent the strongest activity."
         ],
         zh: [
-          "本頁呈現圖七（SPA 結合活性試驗）與圖八（3T3-L1 脂肪細胞分化顯微鏡影像）。依據台灣 119 頁專書第 46 頁說明，SPA 實驗中 0% 代表測試樣品完全取代 [3H]BRL49653 與 GST-PPARγ 蛋白之結合（即結合能力最強），100%（DMSO 控制組）代表無法取代，故柱狀圖最低的 CE-3 與 CE-3-3 為結合活性最佳之區段。"
+          "本頁呈現圖七（SPA 結合活性試驗）與圖八（3T3-L1 脂肪細胞分化顯微鏡影像）。依據台灣 119 頁研究內容第 46 頁說明，SPA 實驗中 0% 代表測試樣品完全取代 [3H]BRL49653 與 GST-PPARγ 蛋白之結合（即結合能力最強），100%（DMSO 控制組）代表無法取代，故柱狀圖最低的 CE-3 與 CE-3-3 為結合活性最佳之區段。"
         ]
       },
       figures: [
@@ -767,7 +763,7 @@ window.CRYPTO_DATA = {
           caption: {
             ja: "図7．各画分におけるPPAR-γ活性を、競合的SPA法で測定した。（a）画分CE-3が最も高い活性を示した。（b）では、画分CE3をさらに分離したところ、CE3-3が特異的なPPAR-γ活性を示す主要画分であることが明らかになった。",
             en: "Figure 7. Activities of PPAR-gamma in each fraction was assayed by a competitive SPA method. (a) Fraction CE-3 showed the highest activity. In panel (b), fraction CE3 was further separated and CE3-3 revealed the key fraction showing specific PPAR-gamma activities.",
-            zh: "圖七（中文手冊圖八）：引藻萃取液各分離區段對 PPARs 結合活性（SPA）。(a) CE-3 段活性最高；(b) 進一步將 CE-3 分離後顯示 CE-3-3 活性最佳。"
+            zh: "圖七（中文研究內容圖八）：引藻萃取液各分離區段對 PPARs 結合活性（SPA）。(a) CE-3 段活性最高；(b) 進一步將 CE-3 分離後顯示 CE-3-3 活性最佳。"
           },
           labels: {
             ja: ["左：縦軸 % (0〜200) / 横軸 CE 1〜CE 8", "右：縦軸 % (0〜100) / 横軸 CE 3-1〜CE 3-6"],
@@ -781,7 +777,7 @@ window.CRYPTO_DATA = {
           caption: {
             ja: "図8．クリプトモナダレスのPPAR-γ活性を、3T3-L1細胞株を用いてさらに評価した。C／D／Eのクリプトモナダレス抽出物は、陽性対照のトログリタゾン（B）と比較して顕著な活性を示した。Aは陰性対照である。",
             en: "Figure 8. The PPAR-gamma activities in the Cryptomonadales were further evaluated by the 3T3-L1 cell line. The extract of Cryptomonadales in panel C/D/E showed significant activities as compared to the positive control of Troglitazone (B). Panel A is a negative control.",
-            zh: "圖八（中文手冊圖九）：引藻內的 PPAR-γ 活性藉由 3T3-L1 脂肪前驅細胞鑑定。A 為陰性對照組，B 為陽性對照 Troglitazone，C/D/E 引藻萃取液均展現顯著脂肪分化活性。"
+            zh: "圖八（中文研究內容圖九）：引藻內的 PPAR-γ 活性藉由 3T3-L1 脂肪前驅細胞鑑定。A 為陰性對照組，B 為陽性對照 Troglitazone，C/D/E 引藻萃取液均展現顯著脂肪分化活性。"
           },
           labels: {
             ja: ["A：陰性対照", "B：トログリタゾン（陽性対照）", "C・D・E：クリプトモナダレス抽出物", "F：原本説明記載なし"],
@@ -800,13 +796,13 @@ window.CRYPTO_DATA = {
           "Panel F appears in Figure 8 but has no condition description in the source caption."
         ],
         zh: [
-          "圖八包含 F 子圖，但無論中英文手冊圖說皆未說明 F 之實驗條件，故保留原貌不予臆測補寫。"
+          "圖八包含 F 子圖，但無論中英文研究內容圖說皆未說明 F 之實驗條件，故保留原貌不予臆測補寫。"
         ]
       }
     },
     {
       id: 10,
-      badge: { ja: "本文 p.8（PDF 10頁）", en: "Body p.8 (PDF p.10)", zh: "正文第8頁（PDF 第10頁）" },
+      badge: { ja: "本文 p.8（10頁）", en: "Body p.8 (Page 10)", zh: "正文第8頁（第10頁）" },
       printNum: "p. 8",
       tocLabel: { ja: "高コレステロール血症・糖尿病試験（図9A）", en: "Cholesterol & Type II Diabetes Trial (Fig. 9A)", zh: "高膽固醇與二型糖尿病臨床觀察（圖9A）" },
       title: {
@@ -825,7 +821,7 @@ window.CRYPTO_DATA = {
         ],
         zh: [
           "在我們實驗室的進一步研究中顯示，引藻富含高活性之 PPAR-α 分子，對肝臟脂質代謝具重要功能，這也許能解釋引藻對高膽固醇血症與糖尿病的調理功效。",
-          "在初步臨床觀察研究中，針對 30 位受測者每天服用 30 粒引藻片（0.2 克／錠），一個月後顯示膽固醇與低密度脂蛋白（LDL）降低了 15%（圖九／中文手冊圖三）。其中 6 位糖尿病患者中有 4 位血糖控制獲得改善；在長期追蹤中（英文版記為一年，中文手冊第 6 頁記為六個月），糖尿病指標「糖化血色素（glycosylated Hgb）」從平均 10% 明顯降低至接近標準值的 7%（中文手冊印為 10mg% 降至 7mg%）。"
+          "在初步臨床觀察研究中，針對 30 位受測者每天服用 30 粒引藻片（0.2 克／錠），一個月後顯示膽固醇與低密度脂蛋白（LDL）降低了 15%（圖九／中文研究內容圖三）。其中 6 位糖尿病患者中有 4 位血糖控制獲得改善；在長期追蹤中（英文版記為一年，中文研究內容第 6 頁記為六個月），糖尿病指標「糖化血色素（glycosylated Hgb）」從平均 10% 明顯降低至接近標準值的 7%（中文研究內容印為 10mg% 降至 7mg%）。"
         ]
       },
       figures: [
@@ -835,7 +831,7 @@ window.CRYPTO_DATA = {
           caption: {
             ja: "図9．クリプトモナダレス30錠を摂取した人における、摂取前、摂取開始2週後および4週後の血中コレステロール値（A）ならびに低密度リポタンパク質（LDL）値（B）の経時的変化。クリプトモナダレスの摂取中止から1か月後には、血中コレステロール値およびLDL値は摂取前の値に戻った。",
             en: "Figure 9. Dynamic changes of blood levels of cholesterol (A) and low density lipoprotein (LDL) (B) in individuals receiving 30 tablets of Cryptomonadales before and after usage for 2, 4 weeks, and returning to baseline one month after withdrawal.",
-            zh: "圖九(A)（中文手冊圖三(A)）：服用 30 粒引藻片於服用前、兩週、四週及停用一個月後血中膽固醇（mg/ml）之動態變化；停用後膽固醇回升至接近服用前數值。"
+            zh: "圖九(A)（中文研究內容圖三(A)）：服用 30 粒引藻片於服用前、兩週、四週及停用一個月後血中膽固醇（mg/ml）之動態變化；停用後膽固醇回升至接近服用前數值。"
           },
           labels: {
             ja: ["A. コレステロール（mg/ml）", "目盛：165〜215", "横軸：摂取前・2週後・4週後・中止後"],
@@ -852,13 +848,13 @@ window.CRYPTO_DATA = {
           "Y-axis unit 'mg/ml' and tablet notation '0.2gm/tablet' are preserved exactly as printed in the original source."
         ],
         zh: [
-          "圖表縱軸原單位為「mg/ml」，保留原貌未擅自改為 mg/dL。另英文版寫追蹤 1 年（10% 降至 7%），台灣中文手冊第 6 頁寫長期 6 個月（10mg% 降至 7mg%）。"
+          "圖表縱軸原單位為「mg/ml」，保留原貌未擅自改為 mg/dL。另英文版寫追蹤 1 年（10% 降至 7%），台灣中文研究內容第 6 頁寫長期 6 個月（10mg% 降至 7mg%）。"
         ]
       }
     },
     {
       id: 11,
-      badge: { ja: "本文 p.9（PDF 11頁）", en: "Body p.9 (PDF p.11)", zh: "正文第9頁（PDF 第11頁）" },
+      badge: { ja: "本文 p.9（11頁）", en: "Body p.9 (Page 11)", zh: "正文第9頁（第11頁）" },
       printNum: "p. 9",
       tocLabel: { ja: "LDL変化・乾癬と関節炎試験（図9B）", en: "LDL Changes & Psoriasis Trial (Fig. 9B)", zh: "LDL 變化與乾癬／關節炎試驗（圖9B）" },
       title: {
@@ -877,7 +873,7 @@ window.CRYPTO_DATA = {
         ],
         zh: [
           "在過去 PPAR-γ 活性藥物 troglitazone 的臨床試驗中意外發現，部分牛皮癬（乾癬）患者的皮膚病變及關節炎獲得改善，這促使我們探索 PPARs 活性劑在抗發炎與免疫調控的潛力。研究證實此效果來自 PPARs 活性劑抑制 NFκB 訊息路徑，進而抑制腫瘤壞死因子（TNF）-α 等發炎性細胞激素分泌，並抑制病毒感染及免疫失調狀態下的 T 細胞與巨噬細胞活化。",
-          "基於上述觀察（中文手冊第 11 頁註明為成大醫院皮膚科李玉雲教授執行的試驗，該頁記為 6 名病患），英文版記載給予 7 名頑固性乾癬病患每日服用 30 粒引藻片，一個月後有 4 名病患的關節炎症狀獲得顯著改善（圖十）。此外，體外（in vitro）試驗中，引藻萃取液亦能顯著抑制 U937 單核球／巨噬細胞株分泌 TNF-α（接續次頁圖十一）。"
+          "基於上述觀察（中文研究內容第 11 頁註明為成大醫院皮膚科李玉雲教授執行的試驗，該頁記為 6 名病患），英文版記載給予 7 名頑固性乾癬病患每日服用 30 粒引藻片，一個月後有 4 名病患的關節炎症狀獲得顯著改善（圖十）。此外，體外（in vitro）試驗中，引藻萃取液亦能顯著抑制 U937 單核球／巨噬細胞株分泌 TNF-α（接續次頁圖十一）。"
         ]
       },
       figures: [
@@ -904,13 +900,13 @@ window.CRYPTO_DATA = {
           "Body text states 7 patients for 1 month, whereas Figure 10 caption on the next page states 6 patients for 2–3 weeks; preserved without silent alteration."
         ],
         zh: [
-          "英文版正文寫 7 位病患／1 個月，下頁圖十圖說寫 6 位病患／2–3 週；台灣中文手冊第 11 頁則正文與圖說均記載成大醫院皮膚科李玉雲教授針對 6 名病患試驗。"
+          "英文版正文寫 7 位病患／1 個月，下頁圖十圖說寫 6 位病患／2–3 週；台灣中文研究內容第 11 頁則正文與圖說均記載成大醫院皮膚科李玉雲教授針對 6 名病患試驗。"
         ]
       }
     },
     {
       id: 12,
-      badge: { ja: "本文 p.10（PDF 12頁）", en: "Body p.10 (PDF p.12)", zh: "正文第10頁（PDF 第12頁）" },
+      badge: { ja: "本文 p.10（12頁）", en: "Body p.10 (Page 12)", zh: "正文第10頁（第12頁）" },
       printNum: "p. 10",
       tocLabel: { ja: "関節炎スコア・TNF-α抑制（図10・11）", en: "Arthritis Score & TNF-α Inhibition (Figs. 10–11)", zh: "關節炎分數與 TNF-α 抑制實驗（圖10・11）" },
       title: {
@@ -926,7 +922,7 @@ window.CRYPTO_DATA = {
           "(Figure 11). Therefore, we speculate that the extract of Cryptomonadales may ameliorate the psoriasis through the regulation of TNK-alpha [sic] through the suppression of NFκB."
         ],
         zh: [
-          "（圖十一）。因此，我們推測引藻萃取液可能透過抑制 NFκB 而調控 TNF-α（英文原文印刷為 TNK-α）之分泌，進而改善乾癬與發炎反應。"
+          "（圖十一）。因此，我們推測引藻萃取液可能透過抑制 NFκB 而調控 TNF-α（英文記載内容印刷為 TNK-α）之分泌，進而改善乾癬與發炎反應。"
         ]
       },
       figures: [
@@ -946,7 +942,7 @@ window.CRYPTO_DATA = {
         },
         {
           number: "11",
-          image: "./assets/images/tnf.png",
+          image: "./assets/images/the high-resolution figure",
           caption: {
             ja: "図11．クリプトモナダレス抽出物は、TPAで誘導したU937細胞によるサイトカインTNF-αの分泌を抑制することができる。",
             en: "Figure 11. Cryptomonadales extract can suppress the secretion of cytokine TNF-alpha by TPA-induced U937 cells.",
@@ -962,20 +958,20 @@ window.CRYPTO_DATA = {
       issues: {
         ja: [
           "本文中の『TNK-α』は原本画像でも明記されており、TNF-αへ黙って変更せず保持。",
-          "図11（tnf.png）の凡例・矢印中の不明記号は、PPTX作成時は判読未確定としていたが、高解像度原図（tnf.png）を直接確認すると「引」（引藻の略）の字体であることが明確に読み取れる。"
+          "図11（the high-resolution figure）の凡例・矢印中の不明記号は、日本語版の編集中は判読未確定としていたが、高解像度原図（the high-resolution figure）を直接確認すると「引」（引藻の略）の字体であることが明確に読み取れる。"
         ],
         en: [
           "Body text prints 'TNK-alpha' (preserved verbatim).",
-          "Direct visual inspection of tnf.png confirms the previously ambiguous symbol next to pretreat/TPA+ is the Chinese character 「引」 (abbreviation for 引藻 / Cryptomonadales)."
+          "Direct visual inspection of the high-resolution figure confirms the previously ambiguous symbol next to pretreat/TPA+ is the Chinese character 「引」 (abbreviation for 引藻 / Cryptomonadales)."
         ],
         zh: [
-          "英文版印為 TNK-alpha（保留原註）；圖十一原始圖檔（tnf.png）可見圖例符號為繁體中文「引」字（引藻縮寫），例如 TPA+LPS+pretreat引、TPA+引。"
+          "英文版印為 TNK-alpha（保留原註）；圖十一原始圖檔（the high-resolution figure）可見圖例符號為繁體中文「引」字（引藻縮寫），例如 TPA+LPS+pretreat引、TPA+引。"
         ]
       }
     },
     {
       id: 13,
-      badge: { ja: "本文 p.11（PDF 13頁）", en: "Body p.11 (PDF p.13)", zh: "正文第11頁（PDF 第13頁）" },
+      badge: { ja: "本文 p.11（13頁）", en: "Body p.11 (Page 13)", zh: "正文第11頁（第13頁）" },
       printNum: "p. 11",
       tocLabel: { ja: "がん研究と皮膚発がんモデル（図12）", en: "Cancer Research & DMBA Model (Fig. 12)", zh: "癌症應用與 DMBA 皮膚癌模式（圖12）" },
       title: {
@@ -1012,7 +1008,7 @@ window.CRYPTO_DATA = {
       ],
       issues: {
         ja: [
-          "本文は「皮膚乳頭腫（skin papilloma）」、図12説明は「皮膚がん（skin cancers）」と区別しており、原文どおり保持。またChang liverを肝がん細胞株に含む記述および「予備的であり今後確認が必要」の限定を保持。"
+          "本文は「皮膚乳頭腫（skin papilloma）」、図12説明は「皮膚がん（skin cancers）」と区別しており、記載内容どおり保持。またChang liverを肝がん細胞株に含む記述および「予備的であり今後確認が必要」の限定を保持。"
         ],
         en: [
           "Body text says 'skin papilloma' while Figure 12 caption says 'skin cancers', and lists 'Chang liver' among hepatoma lines; retained with the original 'preliminary and remain to be confirmed' qualifier."
@@ -1024,7 +1020,7 @@ window.CRYPTO_DATA = {
     },
     {
       id: 14,
-      badge: { ja: "本文 p.12（PDF 14頁）", en: "Body p.12 (PDF p.14)", zh: "正文第12頁（PDF 第13頁）" },
+      badge: { ja: "本文 p.12（14頁）", en: "Body p.12 (Page 14)", zh: "正文第12頁（第13頁）" },
       printNum: "p. 12",
       tocLabel: { ja: "要約と結論", en: "Summary and Conclusion", zh: "總結與結論" },
       title: {
@@ -1058,52 +1054,52 @@ window.CRYPTO_DATA = {
     },
     {
       id: 15,
-      badge: { ja: "参考文献 1–11（PDF 15頁）", en: "Refs 1–11 (PDF p.15)", zh: "參考文獻 1–11（PDF 第14頁）" },
+      badge: { ja: "参考文献 1–11（15頁）", en: "Refs 1–11 (Page 15)", zh: "參考文獻 1–11（第14頁）" },
       printNum: "p. 13",
       tocLabel: { ja: "参考文献 1–11", en: "References 1–11", zh: "參考文獻 1–11" },
       title: { ja: "参考文献（1〜11）", en: "References (1–11)", zh: "參考資料（1–11）" },
       paragraphs: {
         ja: ["原本15ページ（印刷ページ13）に記載された文献1〜11。全26件は下部の「参考文献・注記」セクションで検索・閲覧できます。"],
         en: ["References 1–11 from scan page 15 (printed p. 13). All 26 citations are searchable in the References section below."],
-        zh: ["收錄原手冊第 1–11 篇參考文獻；全部 26 篇可於下方「參考文獻與編註」區完整瀏覽與搜尋。"]
+        zh: ["收錄原研究內容第 1–11 篇參考文獻；全部 26 篇可於下方「參考文獻與編註」區完整瀏覽與搜尋。"]
       },
       refRange: [1, 11],
       figures: [],
       issues: {
-        ja: ["文献1と2は同一論文の重複掲載、文献2・4の受容体ギリシャ文字欠落、文献7〜10の印字綴り（Troglizone等）を原文どおり保持。"],
+        ja: ["文献1と2は同一論文の重複掲載、文献2・4の受容体ギリシャ文字欠落、文献7〜10の印字綴り（Troglizone等）を記載内容どおり保持。"],
         en: ["Refs 1 & 2 cite the same Barak et al. paper; receptor suffixes missing in Refs 2 & 4 and 'Troglizone' in Ref 10 retained as printed."],
         zh: ["文獻 1 與 2 在原冊即重複編號；文獻 2 與 4 缺少受體希臘字母後綴、文獻 10 印為 Troglizone 等皆按原冊保留。"]
       }
     },
     {
       id: 16,
-      badge: { ja: "参考文献 12–23（PDF 16頁）", en: "Refs 12–23 (PDF p.16)", zh: "參考文獻 12–23（PDF 第15頁）" },
+      badge: { ja: "参考文献 12–23（16頁）", en: "Refs 12–23 (Page 16)", zh: "參考文獻 12–23（第15頁）" },
       printNum: "p. 14",
       tocLabel: { ja: "参考文献 12–23", en: "References 12–23", zh: "參考文獻 12–23" },
       title: { ja: "参考文献（12〜23）", en: "References (12–23)", zh: "參考資料（12–23）" },
       paragraphs: {
         ja: ["原本16ページ（印刷ページ14）に記載された文献12〜23。"],
         en: ["References 12–23 from scan page 16 (printed p. 14)."],
-        zh: ["收錄原手冊第 12–23 篇參考文獻。"]
+        zh: ["收錄原研究內容第 12–23 篇參考文獻。"]
       },
       refRange: [12, 23],
       figures: [],
       issues: {
-        ja: ["文献13のJakson、文献19のPerozisome／Gonzalesおよび受容体サフィックス欠落を原文どおり保持。"],
+        ja: ["文献13のJakson、文献19のPerozisome／Gonzalesおよび受容体サフィックス欠落を記載内容どおり保持。"],
         en: ["Retains printed spellings 'Jakson' (Ref 13), 'Perozisome' / 'Gonzales' and missing suffix (Ref 19)."],
         zh: ["保留原冊拼字如 Jakson（13）、Perozisome / Gonzales（19）等。"]
       }
     },
     {
       id: 17,
-      badge: { ja: "参考文献 24–26（PDF 17頁）", en: "Refs 24–26 (PDF p.17)", zh: "參考文獻 24–26（PDF 第16頁）" },
+      badge: { ja: "参考文献 24–26（17頁）", en: "Refs 24–26 (Page 17)", zh: "參考文獻 24–26（第16頁）" },
       printNum: "p. 15",
       tocLabel: { ja: "参考文献 24–26", en: "References 24–26", zh: "參考文獻 24–26" },
       title: { ja: "参考文献（24〜26）", en: "References (24–26)", zh: "參考資料（24–26）" },
       paragraphs: {
         ja: ["原本17ページに記載された文献24〜26（Rose DP 1997, Sarraf P et al. 1998, Tontonoz P et al. 1998）。"],
         en: ["References 24–26 from scan page 17 (Rose DP 1997, Sarraf P et al. 1998, Tontonoz P et al. 1998)."],
-        zh: ["收錄原手冊第 24–26 篇參考文獻（Rose DP 1997, Sarraf P et al. 1998, Tontonoz P et al. 1998）。"]
+        zh: ["收錄原研究內容第 24–26 篇參考文獻（Rose DP 1997, Sarraf P et al. 1998, Tontonoz P et al. 1998）。"]
       },
       refRange: [24, 26],
       figures: [],
@@ -1115,7 +1111,7 @@ window.CRYPTO_DATA = {
     },
     {
       id: 18,
-      badge: { ja: "裏表紙（PDF 18頁）", en: "Back Cover (PDF p.18)", zh: "封底（PDF 第17頁）" },
+      badge: { ja: "裏表紙（18頁）", en: "Back Cover (Page 18)", zh: "封底（第17頁）" },
       printNum: "Back",
       tocLabel: { ja: "裏表紙：PPARs・発行元", en: "Back Cover: PPARs & Imprint", zh: "封底：PPARs 與發行單位" },
       title: { ja: "PPARs — ペルオキシソーム増殖因子活性化受容体", en: "PPARs — Peroxisome Proliferator Activated Receptors", zh: "PPARs — 脂小體增生活化受體" },
@@ -1135,14 +1131,14 @@ window.CRYPTO_DATA = {
       },
       figures: [],
       issues: {
-        ja: ["中国語冊子（17頁）の裏表紙は「引藻公司 發行／台灣省彰化縣」と記載。"],
+        ja: ["中国語研究内容（17頁）の裏表紙は「引藻公司 發行／台灣省彰化縣」と記載。"],
         en: ["Taiwan Chinese Booklet back cover (p. 17) reads '引藻公司 發行／台灣省彰化縣'."],
-        zh: ["對應台灣中文手冊第 17 頁封底「引藻公司 發行／台灣省彰化縣」。"]
+        zh: ["對應台灣中文研究內容第 17 頁封底「引藻公司 發行／台灣省彰化縣」。"]
       }
     }
   ],
 
-  /* ---------- 100g Nutritional Profile (Taiwan 119p pp.11-13) ---------- */
+  /* ---------- 100g Nutritional Profile (Taiwan research pp.11-13) ---------- */
   nutritionCompare: [
     { item: { ja: "タンパク質", en: "Protein", zh: "蛋白質" }, crypto: "60 g", chlorella: "65 g", spirulina: "55–70 g" },
     { item: { ja: "炭水化物", en: "Carbohydrates", zh: "碳水化合物" }, crypto: "14 g", chlorella: "13.2 g", spirulina: "15–25 g" },
@@ -1153,7 +1149,7 @@ window.CRYPTO_DATA = {
     { item: { ja: "RNA / DNA（核酸）", en: "RNA / DNA", zh: "RNA / DNA" }, crypto: "10,000 mg / 3,000 mg", chlorella: "—", spirulina: "—" },
     { item: { ja: "ビタミンA", en: "Vitamin A", zh: "維生素 A" }, crypto: "50,000–55,000 IU", chlorella: "30,100 I.U.", spirulina: "23,000 IU" },
     { item: { ja: "ビタミンB1 / B2 / B6", en: "Vitamins B1 / B2 / B6", zh: "維生素 B1 / B2 / B6" }, crypto: "1.4–1.6 / 4.0–4.8 / 1.9–2.1 mg", chlorella: "1.71 / 7.98 / 1.00 mg", spirulina: "3.5 mg / 4 mg / 800 mcg" },
-    { item: { ja: "ビタミンB12（原文値）", en: "Vitamin B12 (as printed)", zh: "維生素 B12（依原表數值）" }, crypto: "110–126 mg", chlorella: "0.17 mg", spirulina: "200 mcg" },
+    { item: { ja: "ビタミンB12（記載内容値）", en: "Vitamin B12 (as printed)", zh: "維生素 B12（依原表數值）" }, crypto: "110–126 mg", chlorella: "0.17 mg", spirulina: "200 mcg" },
     { item: { ja: "ビタミンC", en: "Vitamin C", zh: "維生素 C" }, crypto: "20–35 mg", chlorella: "40.8 mg", spirulina: "0 mg" },
     { item: { ja: "ビタミンE", en: "Vitamin E", zh: "維生素 E" }, crypto: "9,000–10,000 IU", chlorella: "—", spirulina: "10 mg" },
     { item: { ja: "ビオチン / ビタミン前駆物質", en: "Biotin / Provitamins", zh: "生物素 Biotin / 維生素先質" }, crypto: "180–190 mg / 165–185 mg", chlorella: "—", spirulina: "5 mcg / —" },
@@ -1165,7 +1161,7 @@ window.CRYPTO_DATA = {
     { item: { ja: "銅 / コバルト / クロム", en: "Copper / Cobalt / Chromium", zh: "銅 / 鈷 / 鉻" }, crypto: "微量 (trace)", chlorella: "Cu 29 mg", spirulina: "Cu 1,200 mcg / Cr 250 mcg" }
   ],
 
-  /* ---------- CE-3-3 Fatty Acid Composition (Taiwan 119p p.49 & p.51) ---------- */
+  /* ---------- CE-3-3 Fatty Acid Composition (Taiwan research p.49 & p.51) ---------- */
   ce33FattyAcids: [
     { no: 1, name: "myristic acid [tetradecanoic acid]", ja: "ミリスチン酸", zh: "肉豆蔻酸", chain: "C14:0", rt: "11.928", pct: "1.7%", spa: "1.42", ta: "22" },
     { no: 2, name: "(hexadecadienoic acid?) [note b]", ja: "ヘキサデカジエン酸（推定）", zh: "十六碳二烯酸（推測）", chain: "C16:2", rt: "15.648", pct: "4.3%", spa: "—", ta: "—" },
@@ -1179,12 +1175,12 @@ window.CRYPTO_DATA = {
     { no: 10, name: "stearic acid [octadecanoic acid]", ja: "ステアリン酸", zh: "硬脂酸", chain: "C18:0", rt: "22.682", pct: "2.6%", spa: ">100", ta: "4" }
   ],
 
-  /* ---------- Taiwan Posters (283896.jpg & 283899.jpg) ---------- */
+  /* ---------- Taiwan Posters (2017 study & 2020 study) ---------- */
   posters: [
     {
       id: "2017",
       image: "./assets/images/poster-2017-lung-cancer.jpg",
-      badge: "BMC CAM (2017) • ITRI",
+      badge: "Related study • 2017",
       doi: "DOI: 10.1186/s12906-017-1611-9",
       citation: "Ping-Yi Lin, Ching-Tsan Tsai, Wan-Ling Chuang, Ya-Hsuan Chao, I-Horng Pan, Yu-Kuo Chen, Chi-Chen Lin & Bing-Yen Wang. BMC Complementary and Alternative Medicine (2017) 17:88",
       title: {
@@ -1201,7 +1197,7 @@ window.CRYPTO_DATA = {
     {
       id: "2020",
       image: "./assets/images/poster-2020-cisplatin.jpg",
-      badge: "Ox Med Cell Longev (2020) • ITRI",
+      badge: "Related study • 2020",
       doi: "DOI: 10.1155/2020/7353618",
       citation: "Shyh-Horng Lin, Ming-Han Li, Ka-An Chuang, Ni-Hsuan Lin, Chih-Hsuan Chang, Hsin-Chieh Wu, Ya-Hsuan Chao, Chi-Chien Lin, I-Hong Pan, Ming-Der Perng & Shu-Fang Wen. Oxidative Medicine and Cellular Longevity (2020), Article ID 7353618, 14 pages",
       title: {
@@ -1217,7 +1213,7 @@ window.CRYPTO_DATA = {
     }
   ],
 
-  /* ---------- 2002 NHRI & Diabetes Dossier (糖尿病DM.pdf 6 pages) ---------- */
+  /* ---------- 2002 NHRI & Diabetes Research Collection (historical Taiwan research material 6 pages) ---------- */
   dmPages: [
     {
       page: 1,
@@ -1281,7 +1277,7 @@ window.CRYPTO_DATA = {
     }
   ],
 
-  /* ---------- 119-Page Taiwan Technical Monograph Outline (引藻與 PPAR.pdf) ---------- */
+  /* ---------- 119-Page Taiwan Technical Research Text Outline (Taiwan research content) ---------- */
   book119Chapters: [
     {
       pages: "pp. 1–13",
@@ -1339,25 +1335,25 @@ window.CRYPTO_DATA = {
     }
   ],
 
-  /* ---------- Proper Noun Concordance (固有名詞_中国語原本照合.md + 糖尿病DM.pdf) ---------- */
+  /* ---------- Proper Noun Concordance (固有名詞_中国語原本照合.md + historical Taiwan research material) ---------- */
   properNouns: [
-    { en: "Ih-Jen Su", zh: "蘇益仁", ja: "蘇益仁", source: "Booklet001.pdf p.1, 2" },
-    { en: "International Cryptomonadales Company", zh: "國際引藻公司", ja: "国際引藻公司", source: "Booklet001.pdf p.17" },
-    { en: "International Chlorella Co., Ltd. / Company", zh: "國際綠藻有限公司", ja: "International Chlorella Company（※糖尿病DM.pdf p.5で「國際綠藻有限公司」を確認）", source: "糖尿病DM.pdf p.1, 2, 5" },
-    { en: "Dr. Shun-Te Wang / Prof. Wang Shun Te", zh: "王順德博士", ja: "Shun-Te Wang博士（※糖尿病DM.pdf p.5で「王順德博士」を確認）", source: "糖尿病DM.pdf p.5 / 引藻與 PPAR.pdf p.14" },
-    { en: "National Health Research Institutes (NHRI)", zh: "國家衛生研究院", ja: "国家衛生研究院", source: "Booklet001.pdf p.1, 2, 10" },
-    { en: "Division of Biotechnology and Pharmaceutics", zh: "生技製藥組", ja: "生技製薬組", source: "Booklet001.pdf p.10" },
-    { en: "Department of Health, Taiwan", zh: "台灣衛生署", ja: "台湾衛生署", source: "Booklet001.pdf p.6" },
-    { en: "American Nutrition Association", zh: "美國營養學會", ja: "米国栄養学会", source: "Booklet001.pdf p.3" },
-    { en: "Chang-Gung University", zh: "長庚大學", ja: "長庚大学", source: "Booklet001.pdf p.8" },
-    { en: "Shih / Shih SR", zh: "施信如", ja: "施信如", source: "Booklet001.pdf p.8" },
-    { en: "Takeda", zh: "武田藥廠", ja: "武田薬廠", source: "Booklet001.pdf p.9" },
-    { en: "International Cryptomonadales Biotechnology Co., Ltd.", zh: "國際引藻生物科技股份有限公司", ja: "国際引藻生物科技股份有限公司", source: "283896.jpg / 283899.jpg / 糖尿病DM.pdf p.5" },
-    { en: "Dr. Yu-Sheng Chao (source-only in Chinese edition)", zh: "趙宇生主任", ja: "趙宇生（※中国語冊子p.10・119頁本p.52）", source: "Booklet001.pdf p.10" },
-    { en: "Prof. Yu-Yun Lee, NCKU Dermatology (source-only in Chinese edition)", zh: "成大醫院皮膚科／李玉雲教授", ja: "李玉雲（※中国語冊子p.11）", source: "Booklet001.pdf p.11" }
+    { en: "Ih-Jen Su", zh: "蘇益仁", ja: "蘇益仁", source: "Research context" },
+    { en: "International Cryptomonadales Company", zh: "國際引藻公司", ja: "国際引藻公司", source: "Research context" },
+    { en: "International Chlorella Co., Ltd. / Company", zh: "國際綠藻有限公司", ja: "International Chlorella Company（※historical Taiwan research material p.5で「國際綠藻有限公司」を確認）", source: "Research context" },
+    { en: "Dr. Shun-Te Wang / Prof. Wang Shun Te", zh: "王順德博士", ja: "Shun-Te Wang博士（※historical Taiwan research material p.5で「王順德博士」を確認）", source: "Research context" },
+    { en: "National Health Research Institutes (NHRI)", zh: "國家衛生研究院", ja: "国家衛生研究院", source: "Research context" },
+    { en: "Division of Biotechnology and Pharmaceutics", zh: "生技製藥組", ja: "生技製薬組", source: "Research context" },
+    { en: "Department of Health, Taiwan", zh: "台灣衛生署", ja: "台湾衛生署", source: "Research context" },
+    { en: "American Nutrition Association", zh: "美國營養學會", ja: "米国栄養学会", source: "Research context" },
+    { en: "Chang-Gung University", zh: "長庚大學", ja: "長庚大学", source: "Research context" },
+    { en: "Shih / Shih SR", zh: "施信如", ja: "施信如", source: "Research context" },
+    { en: "Takeda", zh: "武田藥廠", ja: "武田薬廠", source: "Research context" },
+    { en: "International Cryptomonadales Biotechnology Co., Ltd.", zh: "國際引藻生物科技股份有限公司", ja: "国際引藻生物科技股份有限公司", source: "Research context" },
+    { en: "Dr. Yu-Sheng Chao (source-only in Chinese edition)", zh: "趙宇生主任", ja: "趙宇生（※中国語研究内容p.10・台灣研究資料p.52）", source: "Research context" },
+    { en: "Prof. Yu-Yun Lee, NCKU Dermatology (source-only in Chinese edition)", zh: "成大醫院皮膚科／李玉雲教授", ja: "李玉雲（※中国語研究内容p.11）", source: "Research context" }
   ],
 
-  /* ---------- 26 Monograph References ---------- */
+  /* ---------- 26 Research Text References ---------- */
   references: [
     { number: 1, text: "Barak Y, Liao D, He W, et al. Effects of peroxisome proliferator-activated receptor delta on placentation, adiposity, and colorectal cancer. Proc Nat Acad Sci U S A 2002; 99:303 – 308." },
     { number: 2, text: "Barak Y, Liao D, He W, Ong ES, Nelson MC, Olefsky, JM, et al. Effects of peroxisme proliferator-activated receptor- on placentation, adiposity, and colorectal cancer. Proc Natl Acad Sci USA 2002;99:303-8." },

@@ -435,10 +435,10 @@
           : ["Component (per 100 g)", "Cryptomonadales", "Chlorella", "Spirulina"];
       const note =
         state.lang === "ja"
-          ? "出典：台湾『引藻與 PPAR.pdf』11〜13頁。ビタミンB12（110-126 mg）やビオチン（180-190 mg）等の単位は原表の数値をそのまま保持しています。"
+          ? "出典：台湾の栄養成分研究。ビタミンB12（110–126 mg）やビオチン（180–190 mg）等の単位は記載値をそのまま保持しています。"
           : state.lang === "zh"
-          ? "出處：台灣《引藻與 PPAR.pdf》第 11–13 頁。維生素 B12（110–126 mg）與生物素（180–190 mg）等單位皆依原書表格忠實轉錄。"
-          : "Source: Taiwan '引藻與 PPAR.pdf' pp. 11–13. Original table units (including B12 110–126 mg and Biotin 180–190 mg) are preserved verbatim.";
+          ? "出處：台灣營養成分研究。維生素 B12（110–126 mg）與生物素（180–190 mg）等單位均保留記載數值。"
+          : "Source: Taiwan nutritional research. Original table units (including B12 110–126 mg and Biotin 180–190 mg) are preserved verbatim.";
 
       el.innerHTML = `
         <div class="surface-card">
@@ -473,7 +473,7 @@
         state.lang === "ja"
           ? "国家衛生研究院（NHRI）生技製薬組・趙宇生主任チームによるCE-3-3画分（表1・表2、p.49–52）。CE-3-3混合物自体の活性は SPA IC50 = 1.6 μg/ml、TA = 33%（対照薬BRL49653：IC50 = 0.033 μg/ml、TA = 100%）。各単一脂肪酸の加重平均より混合物CE-3-3の方が高いPPARγ活性を示した。"
           : state.lang === "zh"
-          ? "國家衛生研究院生技製藥組趙宇生主任團隊分析之 CE-3-3 區段（《引藻與 PPAR.pdf》表一・表二，第 49–52 頁）。CE-3-3 混合物整體 SPA IC50 = 1.6 μg/ml、TA = 33%（陽性對照 BRL49653：IC50 = 0.033 μg/ml、TA = 100%），活性優於各單一成分加權平均。"
+          ? "國家衛生研究院生技製藥組趙宇生主任團隊分析之 CE-3-3 區段（表一・表二，第 49–52 頁）。CE-3-3 混合物整體 SPA IC50 = 1.6 μg/ml、TA = 33%（陽性對照 BRL49653：IC50 = 0.033 μg/ml、TA = 100%），活性優於各單一成分加權平均。"
           : "Bioassay-guided isolation by Dr. Yu-Sheng Chao's team (NHRI, pp. 49–52). Whole fraction CE-3-3 achieved SPA IC50 = 1.6 μg/ml and TA = 33% (vs. BRL49653 IC50 = 0.033 μg/ml, TA = 100%), outperforming the weighted average of individual standards.";
       const notes =
         state.lang === "ja"
@@ -529,7 +529,7 @@
     } else {
       const title =
         state.lang === "ja"
-          ? "W87-10 株（Chlorella sorokiniana）の理化学特性およびRAPD分子鑑別（台湾『引藻與 PPAR.pdf』p.14, 17–18）"
+          ? "W87-10 株（Chlorella sorokiniana）の理化学特性およびRAPD分子鑑別（台湾研究、p.14, 17–18）"
           : state.lang === "zh"
           ? "引藻 W87-10 品系（Chlorella sorokiniana）之理化特性與 RAPD 分子鑑定（p.14, 17–18）"
           : "Physicochemical Traits & RAPD Fingerprinting of Strain W87-10 (Taiwan Monograph pp. 14, 17–18)";
@@ -608,7 +608,7 @@
               <article class="poster-card">
                 <div class="poster-thumb" style="height:240px;">
                   <img src="${esc(d.image)}" alt="${esc(tObj(d.title))}" loading="lazy"/>
-                  <span class="poster-badge-top">糖尿病DM.pdf • P.${d.page}</span>
+                  <span class="poster-badge-top">${esc(state.lang === "ja" ? "歴史的な台湾研究" : state.lang === "zh" ? "台灣歷史研究" : "Historical Taiwan research")} • ${d.page}</span>
                   <button type="button" class="zoom-pill-btn" data-zoom-src="${esc(d.image)}" data-zoom-title="${esc(tObj(d.title))}">
                     🔍 ${esc(zoomLabel)}
                   </button>
@@ -628,7 +628,7 @@
             .map(
               (ch) => `
               <div class="surface-card">
-                <span class="page-badge" style="margin-bottom:.65rem;">引藻與 PPAR.pdf • ${esc(ch.pages)}</span>
+                <span class="page-badge" style="margin-bottom:.65rem;">${esc(state.lang === "ja" ? "台湾研究" : state.lang === "zh" ? "台灣研究" : "Taiwan research")} • ${esc(ch.pages)}</span>
                 <h3 style="margin:0 0 .5rem;font-size:1.05rem;font-weight:800;color:var(--color-slate-900);">${esc(tObj(ch.title))}</h3>
                 <p style="margin:0;font-size:13.5px;color:var(--color-slate-600);">${esc(tObj(ch.summary))}</p>
               </div>`
